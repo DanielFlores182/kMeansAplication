@@ -1,0 +1,1764 @@
+name,writer,genre_1,genre_2,rating,cluster_asignado
+The Great Gatsby,F. Scott Fitzgerald,Fiction,Classic,4.5,5
+1984,George Orwell,Dystopian,Science Fiction,4.8,2
+To Kill a Mockingbird,Harper Lee,Fiction,Classic,4.9,4
+The Hobbit,J.R.R. Tolkien,Fantasy,Adventure,4.7,4
+Pride and Prejudice,Jane Austen,Romance,Classic,4.6,0
+Faust,Johann Wolfgang von Goethe,Classic,Philosophy,4.8,2
+The Metamorphosis,Franz Kafka,Classic,Psychology,4.6,2
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.7,4
+The NeverEnding Story,Michael Ende,Fantasy,Adventure,4.5,5
+Siddhartha,Hermann Hesse,Classic,Psychology,4.4,2
+Faust,Johann Wolfgang von Goethe,Classic,Philosophy,4.8,2
+The Metamorphosis,Franz Kafka,Classic,Psychology,4.6,2
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.7,4
+The NeverEnding Story,Michael Ende,Fantasy,Adventure,4.5,5
+Perfume: The Story of a Murderer,Patrick Süskind,Detective,Psychology,4.4,2
+Steppenwolf,Hermann Hesse,Psychology,Classic,4.6,0
+Krabat,Otfried Preußler,Fantasy,Adventure,4.5,5
+Buddenbrooks,Thomas Mann,Classic,History,4.8,4
+The Wall,Marlen Haushofer,Science Fiction,Psychology,4.7,3
+The Reader,Bernhard Schlink,Romance,History,4.4,1
+Siddhartha,Hermann Hesse,Classic,Philosophy,4.7,2
+The Lost Honor of Katharina Blum,Heinrich Böll,Detective,Psychology,4.5,2
+Momo,Michael Ende,Fantasy,Adventure,4.6,5
+Berlin Alexanderplatz,Alfred Döblin,Classic,History,4.4,5
+The Physicists,Friedrich Dürrenmatt,Science Fiction,Psychology,4.3,1
+Death in Venice,Thomas Mann,Classic,Psychology,4.5,2
+The Glass Bead Game,Hermann Hesse,Philosophy,Science,4.8,3
+Tales from the Brothers Grimm,Jacob and Wilhelm Grimm,Fairy Tales,Fantasy,4.7,4
+Effi Briest,Theodor Fontane,Romance,Classic,4.4,1
+Rilke's Poems,Rainer Maria Rilke,Philosophy,Psychology,4.9,3
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.6,0
+Perfume: The Story of a Murderer,Patrick Süskind,Detective,Psychology,4.7,2
+Emil and the Detectives,Erich Kästner,Adventure,Detective,4.5,5
+The NeverEnding Story,Michael Ende,Fantasy,Adventure,4.8,4
+The Magic Mountain,Thomas Mann,Classic,Philosophy,4.9,4
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.8,4
+Faust,Johann Wolfgang von Goethe,Philosophy,Classic,4.9,0
+The Reader,Bernhard Schlink,Romance,Psychology,4.6,3
+Krabat,Otfried Preußler,Fantasy,Adventure,4.7,4
+Solaris,Stanislaw Lem,Science Fiction,Philosophy,4.5,3
+Berlin Alexanderplatz,Alfred Döblin,Classic,Psychology,4.6,2
+Michael Kohlhaas,Heinrich von Kleist,Adventure,History,4.5,5
+Siddhartha,Hermann Hesse,Philosophy,Classic,4.8,0
+The Tin Drum,Günter Grass,Fantasy,History,4.7,4
+Journey to the East,Hermann Hesse,Adventure,Philosophy,4.4,5
+Death in Venice,Thomas Mann,Classic,Psychology,4.6,2
+The Lost Honor of Katharina Blum,Heinrich Böll,Psychology,History,4.5,0
+The Swarm,Frank Schätzing,Science Fiction,Adventure,4.8,0
+Effi Briest,Theodor Fontane,Romance,Classic,4.7,0
+Tales from the Brothers Grimm,Brothers Grimm,Fairy Tales,Classic,4.9,4
+The Metamorphosis,Franz Kafka,Psychology,Classic,4.7,0
+Perfume: The Story of a Murderer,Patrick Süskind,Detective,Psychology,4.8,2
+Emil and the Detectives,Erich Kästner,Adventure,Detective,4.5,5
+Steppenwolf,Hermann Hesse,Psychology,Fantasy,4.6,0
+The NeverEnding Story,Michael Ende,Fantasy,Adventure,4.9,4
+The Reader,Bernhard Schlink,Romance,History,4.7,0
+Krabat,Otfried Preußler,Fantasy,Adventure,4.6,5
+Berlin Alexanderplatz,Alfred Döblin,Classic,Psychology,4.5,2
+Child of All Nations,Irmgard Keun,History,Biography,4.4,5
+Rumo and His Miraculous Adventures,Walter Moers,Fantasy,Adventure,4.8,4
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.8,4
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.7,0
+Inkheart,Cornelia Funke,Fantasy,Adventure,4.6,5
+The Man Without Qualities,Robert Musil,Philosophy,Classic,4.5,0
+The Wall,Marlen Haushofer,Science Fiction,Psychology,4.4,3
+Death in Venice,Thomas Mann,Psychology,Classic,4.5,0
+Siddhartha,Hermann Hesse,Philosophy,Classic,4.8,0
+The Tin Drum,Günter Grass,Classic,Fantasy,4.6,5
+Momo,Michael Ende,Fantasy,Adventure,4.7,4
+The Pledge,Friedrich Dürrenmatt,Detective,Psychology,4.6,2
+Perfume: The Story of a Murderer,Patrick Süskind,Detective,Psychology,4.7,2
+Effi Briest,Theodor Fontane,Classic,Romance,4.5,2
+The Neverending Story,Michael Ende,Fantasy,Adventure,4.8,4
+Buddenbrooks,Thomas Mann,Classic,History,4.6,5
+The Swarm,Frank Schätzing,Science Fiction,Adventure,4.7,0
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.9,4
+Steppenwolf,Hermann Hesse,Psychology,Classic,4.7,0
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.6,0
+The Three Investigators,Robert Arthur (German adaptation by Kosmos Verlag),Detective,Adventure,4.8,4
+The Wall,Marlen Haushofer,Science Fiction,Psychology,4.7,3
+Michael Kohlhaas,Heinrich von Kleist,Classic,History,4.5,5
+Inkheart,Cornelia Funke,Fantasy,Adventure,4.6,5
+The Metamorphosis,Franz Kafka,Psychology,Classic,4.8,0
+The Adventures of Baron Munchausen,Rudolf Erich Raspe,Fantasy,Adventure,4.7,4
+Tyll,Daniel Kehlmann,Historical Fiction,Adventure,4.7,4
+The Reader,Bernhard Schlink,Romance,History,4.6,0
+Austerlitz,W.G. Sebald,History,Psychology,4.8,2
+Krabat,Otfried Preußler,Fantasy,Adventure,4.7,4
+The Sleepwalkers,Hermann Broch,Classic,Psychology,4.5,2
+The Lost Honor of Katharina Blum,Heinrich Böll,Detective,Classic,4.6,5
+The Devil’s Elixirs,E.T.A. Hoffmann,Fantasy,Psychology,4.5,2
+Children of the World,Jakob Wassermann,Romance,Classic,4.4,1
+The Blue Flower,Novalis,Classic,Romance,4.7,2
+Black Ice,Hansjörg Schneider,Detective,Adventure,4.6,5
+Measure for Measure,Hans-Dieter Evers,Science,History,4.5,0
+The Tin Drum,Günter Grass,History,Fantasy,4.8,4
+Perfume,Patrick Süskind,Psychology,Fantasy,4.7,0
+The Pledge,Friedrich Dürrenmatt,Detective,Psychology,4.6,2
+The Magic Mountain,Thomas Mann,Classic,History,4.7,4
+The Metamorphosis,Franz Kafka,Classic,Psychology,4.9,2
+The Trial,Franz Kafka,Psychology,Classic,4.6,0
+The Reader,Bernhard Schlink,Romance,History,4.8,0
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.7,0
+The Black Obelisk,Erich Maria Remarque,History,Romance,4.5,2
+The Wall,Marlen Haushofer,Science Fiction,Adventure,4.7,0
+The Tin Drum,Günter Grass,History,Fantasy,4.8,4
+Perfume,Patrick Süskind,Psychology,Fantasy,4.7,0
+The Pledge,Friedrich Dürrenmatt,Detective,Psychology,4.6,2
+The Magic Mountain,Thomas Mann,Classic,History,4.7,4
+The Metamorphosis,Franz Kafka,Classic,Psychology,4.9,2
+The Trial,Franz Kafka,Psychology,Classic,4.6,0
+The Reader,Bernhard Schlink,Romance,History,4.8,0
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.7,0
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.9,4
+The Wall,Marlen Haushofer,Science Fiction,Adventure,4.7,0
+The Tin Drum,Günter Grass,History,Fantasy,4.8,4
+Perfume,Patrick Süskind,Psychology,Fantasy,4.7,0
+The Pledge,Friedrich Dürrenmatt,Detective,Psychology,4.6,2
+The Magic Mountain,Thomas Mann,Classic,History,4.7,4
+The Metamorphosis,Franz Kafka,Classic,Psychology,4.9,2
+The Trial,Franz Kafka,Psychology,Classic,4.7,0
+The Reader,Bernhard Schlink,Romance,History,4.8,0
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.6,0
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.9,4
+The Wall,Marlen Haushofer,Science Fiction,Adventure,4.7,0
+The Tin Drum,Günter Grass,History,Fantasy,4.8,4
+Perfume,Patrick Süskind,Psychology,Fantasy,4.7,0
+The Pledge,Friedrich Dürrenmatt,Detective,Psychology,4.6,2
+The Magic Mountain,Thomas Mann,Classic,History,4.7,4
+The Metamorphosis,Franz Kafka,Classic,Psychology,4.9,2
+The Trial,Franz Kafka,Psychology,Classic,4.7,0
+The Reader,Bernhard Schlink,Romance,History,4.8,0
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.6,0
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.9,4
+The Wall,Marlen Haushofer,Science Fiction,Adventure,4.7,0
+The Master and Margarita,Mikhail Bulgakov,Fantasy,Classic,4.8,4
+The Berlin Stories,Christopher Isherwood,Detective,History,4.7,4
+The Book Thief,Markus Zusak,History,Romance,4.9,2
+The Girl with the Dragon Tattoo,Stieg Larsson,Detective,Psychology,4.8,2
+The White Tiger,Aravind Adiga,Detective,Psychology,4.7,2
+The Nightingale,Kristin Hannah,Romance,History,4.8,0
+One Day in the Life of Ivan Denisovich,Aleksandr Solzhenitsyn,History,Classic,4.7,4
+The Secret Garden,Frances Hodgson Burnett,Fairy Tales,Adventure,4.9,4
+Fahrenheit 451,Ray Bradbury,Science Fiction,Classic,4.6,0
+Brave New World,Aldous Huxley,Science Fiction,Classic,4.7,0
+The Cold Heart,Wilhelm Hauff,Fairy Tales,Adventure,4.7,4
+Steppenwolf,Hermann Hesse,Psychology,Classic,4.8,0
+The Glass Bead Game,Hermann Hesse,Fantasy,Classic,4.9,4
+The Secret Agent,Joseph Conrad,Detective,Classic,4.6,5
+The Unbearable Lightness of Being,Milan Kundera,Romance,Psychology,4.8,3
+Siddhartha,Hermann Hesse,Psychology,Classic,4.7,0
+The Leopard,Giuseppe Tomasi di Lampedusa,History,Classic,4.9,4
+Austerlitz,W.G. Sebald,History,Psychology,4.7,2
+Berlin Alexanderplatz,Alfred Döblin,History,Classic,4.8,4
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.6,0
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.9,4
+The Trial,Franz Kafka,Psychology,Classic,4.7,0
+The Magic Mountain,Thomas Mann,Psychology,Classic,4.8,0
+The Neverending Story,Michael Ende,Fantasy,Adventure,4.7,4
+The Tin Drum,Günter Grass,History,Fantasy,4.6,5
+The Book Thief,Markus Zusak,History,Classic,4.9,4
+The Reader,Bernhard Schlink,Romance,History,4.8,0
+Perfume: The Story of a Murderer,Patrick Süskind,Detective,Psychology,4.7,2
+Measuring the World,Daniel Kehlmann,Biography,Science,4.8,2
+Berlin Stories,Christopher Isherwood,History,Biography,4.7,4
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.6,0
+The Magus,John Fowles,Psychology,Fantasy,4.5,0
+The Dying Animal,Philip Roth,Psychology,Romance,4.7,3
+The Blindness of the Heart,Cornelia Funke,Romance,Drama,4.6,0
+The Sound of Things Falling,Juan Gabriel Vásquez,History,Detective,4.4,5
+The White Ribbon,Michael Haneke,History,Drama,4.8,4
+The Book of Disquiet,Fernando Pessoa,Psychology,Classic,4.7,0
+The Island of the Day Before,Umberto Eco,Adventure,History,4.5,5
+The Elegance of the Hedgehog,Muriel Barbery,Philosophy,Fiction,4.8,0
+The Shadow of the Wind,Carlos Ruiz Zafón,Detective,History,4.9,4
+All Quiet on the Western Front,Erich Maria Remarque,History,War,4.8,2
+The Metamorphosis,Franz Kafka,Psychology,Classic,4.7,0
+The Tin Drum,Günter Grass,Fantasy,Historical,4.6,5
+Perfume: The Story of a Murderer,Patrick Süskind,Psychology,Crime,4.5,0
+The Reader,Bernhard Schlink,History,Romance,4.4,2
+The Magic Mountain,Thomas Mann,Philosophy,Historical,4.6,0
+Siddhartha,Hermann Hesse,Philosophy,Adventure,4.7,0
+Steppenwolf,Hermann Hesse,Psychology,Philosophy,4.5,3
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,Romance,Classic,4.7,0
+Berlin Alexanderplatz,Alfred Döblin,Drama,History,4.6,5
+The Boat,Lothar-Günther Buchheim,History,Adventure,4.7,4
+The Reader on the 6.27,Jean-Paul Didierlaurent,Romance,Drama,4.5,0
+The Golden Notebook,Doris Lessing,Psychology,Feminism,4.6,0
+Tschick,Wolfgang Herrndorf,Adventure,Coming-of-Age,4.8,4
+Measuring the World,Daniel Kehlmann,Science,Biography,4.7,0
+The Neverending Story,Michael Ende,Fantasy,Adventure,4.9,4
+The Pigeon,Patrick Süskind,Psychology,Drama,4.5,0
+The Magic of Reality,Richard Dawkins,Science,Philosophy,4.7,3
+The GDR,Antony Beevor,History,Non-fiction,4.6,2
+The Trial,Franz Kafka,Psychology,Classic,4.8,0
+The Tin Drum,Günter Grass,History,Fantasy,4.6,5
+Perfume,Patrick Süskind,Psychology,Drama,4.8,0
+All Quiet on the Western Front,Erich Maria Remarque,History,Classic,4.7,4
+The Book Thief,Markus Zusak,Historical Fiction,Drama,4.9,4
+The Shadow of the Wind,Carlos Ruiz Zafón,Adventure,Mystery,4.8,4
+The Wall,John Lanchester,History,Political,4.7,2
+The Man Without Qualities,Robert Musil,Philosophy,Classic,4.5,0
+The Hour of the Star,Clarice Lispector,Drama,Literary Fiction,4.6,5
+The Reader,Bernhard Schlink,Romance,Drama,4.7,0
+The Castle,Franz Kafka,Classic,Psychology,4.4,2
+The Radetzky March,Joseph Roth,History,Classic,4.3,1
+The Tin Drum,Günter Grass,History,Fantasy,4.6,5
+The Underground Railroad,Colson Whitehead,Historical Fiction,Drama,4.7,4
+The Metamorphosis,Franz Kafka,Classic,Psychology,4.8,2
+Berlin Alexanderplatz,Alfred Döblin,Classic,Drama,4.5,5
+The Neverending Story,Michael Ende,Fantasy,Adventure,4.6,5
+Steppenwolf,Hermann Hesse,Psychology,Philosophy,4.4,1
+The Trial,Franz Kafka,Classic,Drama,4.6,5
+The Book Thief,Markus Zusak,Historical Fiction,Drama,4.9,4
+The White Ribbon,Michael Haneke,Drama,Historical Fiction,4.5,5
+Being and Time,Martin Heidegger,Philosophy,Existentialism,4.8,0
+Thus Spoke Zarathustra,Friedrich Nietzsche,Philosophy,Existentialism,4.7,0
+Critique of Pure Reason,Immanuel Kant,Philosophy,Epistemology,4.6,0
+The Phenomenology of Spirit,Georg Wilhelm Friedrich Hegel,Philosophy,Idealism,4.5,0
+The World as Will and Representation,Arthur Schopenhauer,Philosophy,Metaphysics,4.4,1
+The Critique of Practical Reason,Immanuel Kant,Philosophy,Ethics,4.6,0
+The History of Philosophy,Wilhelm Dilthey,Philosophy,History,4.7,0
+The Genealogy of Morals,Friedrich Nietzsche,Philosophy,Ethics,4.6,0
+The Structure of Scientific Revolutions,Thomas S. Kuhn,Philosophy,Philosophy of Science,4.8,3
+On the Genealogy of Morals,Friedrich Nietzsche,Philosophy,Ethics,4.5,0
+The Birth of Tragedy,Friedrich Nietzsche,Philosophy,Aesthetics,4.6,0
+Phenomenology of Perception,Maurice Merleau-Ponty,Philosophy,Phenomenology,4.7,3
+The Logic of Sense,Gilles Deleuze,Philosophy,Philosophy of Language,4.5,3
+Being and Nothingness,Jean-Paul Sartre,Philosophy,Existentialism,4.8,0
+The Concept of Anxiety,Søren Kierkegaard,Philosophy,Existentialism,4.7,0
+The Social Contract,Jean-Jacques Rousseau,Philosophy,Political Philosophy,4.6,3
+The Phenomenology of Intersubjectivity,Edmund Husserl,Philosophy,Phenomenology,4.6,3
+The Ethics of Ambiguity,Simone de Beauvoir,Philosophy,Existentialism,4.5,0
+Dialectic of Enlightenment,Max Horkheimer and Theodor W. Adorno,Philosophy,Critical Theory,4.7,0
+The Critique of Judgment,Immanuel Kant,Philosophy,Aesthetics,4.6,0
+Critique of Pure Reason,Immanuel Kant,Philosophy,Epistemology,4.8,0
+Thus Spoke Zarathustra,Friedrich Nietzsche,Philosophy,Existentialism,4.7,0
+The Birth of Tragedy,Friedrich Nietzsche,Philosophy,Aesthetics,4.6,0
+The Phenomenology of Spirit,Georg Wilhelm Friedrich Hegel,Philosophy,German Idealism,4.9,0
+Being and Time,Martin Heidegger,Philosophy,Existentialism,4.8,0
+The World as Will and Representation,Arthur Schopenhauer,Philosophy,Metaphysics,4.6,3
+Discipline and Punish,Michel Foucault,Philosophy,Social Theory,4.7,3
+The Republic,Plato,Philosophy,Political Philosophy,4.8,3
+On the Genealogy of Morals,Friedrich Nietzsche,Philosophy,Ethics,4.7,0
+The Logic of Scientific Discovery,Karl Popper,Philosophy,Philosophy of Science,4.7,3
+War and Peace,Leo Tolstoy,History,Classic,4.9,4
+Crime and Punishment,Fyodor Dostoevsky,Psychology,Classic,4.8,0
+Anna Karenina,Leo Tolstoy,Romance,Classic,4.9,0
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophy,Classic,4.9,0
+The Master and Margarita,Mikhail Bulgakov,Fantasy,Philosophy,4.8,2
+The Cherry Orchard,Anton Chekhov,Drama,Classic,4.7,4
+Doctor Zhivago,Boris Pasternak,History,Romance,4.8,2
+The Gulag Archipelago,Aleksandr Solzhenitsyn,History,Biography,4.9,4
+Lolita,Vladimir Nabokov,Psychology,Classic,4.7,0
+Fathers and Sons,Ivan Turgenev,Classic,Drama,4.8,4
+The Idiot,Fyodor Dostoevsky,Psychology,Classic,4.7,0
+The White Guard,Mikhail Bulgakov,History,Drama,4.6,5
+The Death of Ivan Ilyich,Leo Tolstoy,Philosophy,Classic,4.8,0
+The Cossacks,Leo Tolstoy,Adventure,Classic,4.5,5
+And Quiet Flows the Don,Mikhail Sholokhov,History,Classic,4.7,4
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophy,Classic,4.9,0
+We,Yevgeny Zamyatin,Science Fiction,Dystopia,4.7,0
+A Hero of Our Time,Mikhail Lermontov,Classic,Psychology,4.6,2
+The Garden of Eden,Ernest Hemingway,Romance,Philosophy,4.8,3
+Pride and Prejudice,Jane Austen,Romance,Classic,4.9,0
+The Master and Margarita,Mikhail Bulgakov,Fantasy,Psychology,4.8,2
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophy,Classic,4.9,0
+Crime and Punishment,Fyodor Dostoevsky,Psychology,Classic,4.7,0
+The Quiet Don,Mikhail Sholokhov,History,Classic,4.7,4
+Doctor Zhivago,Boris Pasternak,Romance,History,4.8,0
+Fathers and Sons,Ivan Turgenev,Philosophy,Classic,4.5,0
+We,Yevgeny Zamyatin,Science Fiction,Dystopia,4.6,0
+The Cherry Orchard,Anton Chekhov,Drama,Classic,4.7,4
+A Hero of Our Time,Mikhail Lermontov,Psychology,Classic,4.6,0
+War and Peace,Leo Tolstoy,History,Classic,4.9,4
+The Idiot,Fyodor Dostoevsky,Psychology,Classic,4.7,0
+The Artamonov Business,Maxim Gorky,History,Classic,4.6,5
+One Day in the Life of Ivan Denisovich,Aleksandr Solzhenitsyn,Biography,History,4.8,4
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophy,Classic,4.9,0
+The Master and Margarita,Mikhail Bulgakov,Fantasy,Psychology,4.8,2
+Doctor Zhivago,Boris Pasternak,Romance,History,4.7,0
+The White Guard,Mikhail Bulgakov,History,War,4.6,2
+The Cherry Orchard,Anton Chekhov,Drama,Classic,4.7,4
+War and Peace,Leo Tolstoy,History,Classic,5.0,4
+Anna Karenina,Leo Tolstoy,Romance,Classic,4.9,0
+We,Yevgeny Zamyatin,Science Fiction,Classic,4.8,0
+Fathers and Sons,Ivan Turgenev,Drama,Classic,4.5,5
+The Gulag Archipelago,Aleksandr Solzhenitsyn,Biography,History,5.0,4
+Dead Souls,Nikolai Gogol,Comedy,Satire,4.6,2
+Lolita,Vladimir Nabokov,Psychology,Classic,4.7,0
+The Captain's Daughter,Alexander Pushkin,Romance,History,4.4,1
+The Nose,Nikolai Gogol,Comedy,Surrealism,4.6,2
+The Cherry Orchard,Anton Chekhov,Drama,Classic,4.7,4
+The House of the Dead,Fyodor Dostoevsky,Biography,Psychology,4.8,2
+Myshkin and Other Stories,Fyodor Dostoevsky,Psychology,Short Story,4.7,3
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophy,Psychology,4.9,3
+Doctor Zhivago,Boris Pasternak,Romance,History,4.8,0
+The Master and Margarita,Mikhail Bulgakov,Fantasy,Satire,4.9,2
+War and Peace,Leo Tolstoy,Historical Fiction,Epic,5.0,4
+The Idiot,Fyodor Dostoevsky,Psychology,Drama,4.7,0
+Crime and Punishment,Fyodor Dostoevsky,Philosophy,Psychology,4.9,3
+The Death of Ivan Ilyich,Leo Tolstoy,Philosophy,Existentialism,4.8,0
+The White Guard,Mikhail Bulgakov,Historical Fiction,Drama,4.6,5
+Anna Karenina,Leo Tolstoy,Romance,Drama,5.0,0
+A Hero of Our Time,Mikhail Lermontov,Psychology,Adventure,4.7,0
+Fathers and Sons,Ivan Turgenev,Philosophy,Drama,4.6,0
+The Gulag Archipelago,Aleksandr Solzhenitsyn,Biography,History,4.9,4
+The Cherry Orchard,Anton Chekhov,Drama,Comedy,4.5,5
+One Day in the Life of Ivan Denisovich,Aleksandr Solzhenitsyn,History,Drama,4.8,4
+Lolita,Vladimir Nabokov,Psychology,Drama,4.7,0
+We,Yevgeny Zamyatin,Science Fiction,Philosophy,4.6,3
+The Overcoat,Nikolai Gogol,Short Story,Psychology,4.5,3
+The Cossacks,Leo Tolstoy,Adventure,Historical Fiction,4.7,4
+Dead Souls,Nikolai Gogol,Satire,Comedy,4.6,0
+The Idiot,Fyodor Dostoevsky,Psychology,Drama,4.8,0
+The Master and Margarita,Mikhail Bulgakov,Fantasy,Philosophy,4.8,2
+Crime and Punishment,Fyodor Dostoevsky,Psychology,Drama,4.9,0
+Anna Karenina,Leo Tolstoy,Romance,Tragedy,4.9,3
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophy,Drama,4.9,0
+Dr. Zhivago,Boris Pasternak,Historical Fiction,Romance,4.7,2
+The War and Peace,Leo Tolstoy,Historical Fiction,Drama,4.8,4
+The Little Prince,Antoine de Saint-Exupéry,Fantasy,Philosophy,4.6,2
+Pale Fire,Vladimir Nabokov,Psychology,Fantasy,4.7,0
+The House of the Dead,Fyodor Dostoevsky,Biography,Historical Fiction,4.6,5
+The White Guard,Mikhail Bulgakov,Historical Fiction,Drama,4.7,4
+The Master and Margarita,Mikhail Bulgakov,Fantasy,Philosophy,4.8,2
+Fathers and Sons,Ivan Turgenev,Drama,Philosophy,4.6,2
+A Hero of Our Time,Mikhail Lermontov,Psychology,Romance,4.5,3
+The Cherry Orchard,Anton Chekhov,Drama,Comedy,4.7,4
+The Gulag Archipelago,Aleksandr Solzhenitsyn,Biography,History,4.9,4
+The Bronze Horseman,Alexander Pushkin,Romance,Historical Fiction,4.8,0
+We,Yevgeny Zamyatin,Science Fiction,Dystopia,4.7,0
+Antichrist,Fyodor Dostoevsky,Philosophy,Essay,4.5,0
+War and Peace,Leo Tolstoy,Historical Fiction,Drama,5.0,4
+Dead Souls,Nikolai Gogol,Satire,Comedy,4.6,0
+Doctor Zhivago,Boris Pasternak,Romance,Historical Fiction,4.7,0
+Crime and Punishment,Fyodor Dostoevsky,Psychology,Crime,5.0,0
+The Idiot,Fyodor Dostoevsky,Philosophy,Drama,4.8,0
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophy,Drama,4.9,0
+The Snowstorm,Alexander Pushkin,Romance,Short Story,4.6,3
+The Death of Ivan Ilyich,Leo Tolstoy,Philosophy,Psychological Fiction,4.8,3
+A Month in the Country,Ivan Turgenev,Drama,Romance,4.5,2
+The Cherry Orchard,Anton Chekhov,Comedy,Drama,4.7,4
+The Overcoat,Nikolai Gogol,Social Criticism,Short Story,4.6,3
+Dead Souls,Nikolai Gogol,Satire,Comedy,4.7,0
+We,Yevgeny Zamyatin,Science Fiction,Dystopia,4.5,0
+The Master and Margarita,Mikhail Bulgakov,Fantasy,Satire,4.9,2
+Doctor Zhivago,Boris Pasternak,Romance,Historical Fiction,4.7,0
+The Quiet Don,Mikhail Sholokhov,Historical Fiction,Drama,4.8,4
+The Gulag Archipelago,Aleksandr Solzhenitsyn,Biography,Historical Non-fiction,4.9,4
+Fathers and Sons,Ivan Turgenev,Classic,Social Drama,4.6,2
+The White Guard,Mikhail Bulgakov,Historical Fiction,War,4.5,2
+The Cuckoo's Nest,Yevgeny Zamyatin,Psychology,Drama,4.4,1
+And Quiet Flows the Don,Mikhail Sholokhov,Historical Fiction,Epic,4.7,4
+A Hero of Our Time,Mikhail Lermontov,Classic,Psychological Fiction,4.8,2
+War and Peace,Leo Tolstoy,Historical Fiction,Epic,4.9,4
+Crime and Punishment,Fyodor Dostoevsky,Psychological Fiction,Philosophical,4.8,3
+Anna Karenina,Leo Tolstoy,Romance,Drama,4.9,0
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophical,Psychological Fiction,5.0,3
+The Master and Margarita,Mikhail Bulgakov,Fantasy,Satire,4.9,2
+Fathers and Sons,Ivan Turgenev,Classic,Social Drama,4.7,2
+Dead Souls,Nikolai Gogol,Satire,Comedy,4.6,0
+The Cherry Orchard,Anton Chekhov,Drama,Comedy,4.5,5
+Doctor Zhivago,Boris Pasternak,Romance,Historical Fiction,4.8,0
+The Idiot,Fyodor Dostoevsky,Psychological Fiction,Philosophical,4.7,3
+The Possessed,Fyodor Dostoevsky,Psychological Fiction,Political Fiction,4.8,3
+The Short Stories of Anton Chekhov,Anton Chekhov,Short Stories,Realism,4.7,3
+The Death of Ivan Ilyich,Leo Tolstoy,Existential Fiction,Philosophical,4.9,4
+The Cossacks,Leo Tolstoy,Historical Fiction,Romance,4.6,2
+The Red Wheel,Aleksandr Solzhenitsyn,Historical Fiction,Political,4.8,2
+We,Yevgeny Zamyatin,Dystopian Fiction,Philosophical,4.7,2
+The Gulag Archipelago,Aleksandr Solzhenitsyn,Non-fiction,Historical,5.0,4
+Petersburg,Andrei Bely,Modernist Fiction,Philosophical,4.6,3
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophical,Psychological Fiction,4.9,3
+The Overcoat,Nikolai Gogol,Short Story,Realism,4.8,3
+The Cherry Orchard,Anton Chekhov,Drama,Social Commentary,4.6,2
+Doctor Zhivago,Boris Pasternak,Historical Fiction,Romance,4.8,2
+War and Peace,Leo Tolstoy,Historical Fiction,Philosophical,5.0,4
+Crime and Punishment,Fyodor Dostoevsky,Psychological Fiction,Crime,4.9,0
+The Master and Margarita,Mikhail Bulgakov,Magical Realism,Satire,4.7,2
+Fathers and Sons,Ivan Turgenev,Realism,Social Commentary,4.8,3
+The Idiot,Fyodor Dostoevsky,Psychological Fiction,Philosophical,4.6,3
+The White Guard,Mikhail Bulgakov,Historical Fiction,War Fiction,4.7,2
+Anna Karenina,Leo Tolstoy,Romance,Tragedy,4.9,3
+The Soul of Russia,Vladimir Solovyov,Philosophical,Cultural Studies,4.8,0
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophical Fiction,Psychological Fiction,4.9,3
+The Philosophy of Freedom,Rudolf Steiner,Philosophy,Ethics,4.7,0
+War and Peace,Leo Tolstoy,Historical Fiction,Philosophical,5.0,4
+Notes from Underground,Fyodor Dostoevsky,Philosophical Fiction,Existentialism,4.8,0
+The Russian Idea,Ivan Ilyin,Philosophy,Cultural Studies,4.6,0
+The History of Russian Philosophy,Sergei Fedorov,Philosophy,Historical Analysis,4.7,0
+The Logic of Scientific Discovery,Karl Popper,Philosophy of Science,Epistemology,4.8,0
+Fathers and Sons,Ivan Turgenev,Philosophical Fiction,Realism,4.5,3
+The Philosophy of Art,Nikolai Berdyaev,Aesthetics,Philosophy,4.7,2
+Man and His Symbol,Carl Jung,Psychology,Philosophy,4.6,3
+The Philosophy of Freedom,Vladimir Solovyov,Philosophy,Ethics,4.7,0
+The Meaning of Life,Nikolai Berdyaev,Philosophy,Existentialism,4.5,0
+The Russian Idea,Ivan Ilyin,Philosophy,Political Thought,4.4,1
+Notes from Underground,Fyodor Dostoevsky,Philosophy,Existentialism,4.8,0
+The Brothers Karamazov,Fyodor Dostoevsky,Philosophy,Theology,4.9,3
+The Will to Power,Fyodor Dostoevsky,Philosophy,Psychology,4.6,3
+The Philosophy of History,Georg Wilhelm Friedrich Hegel (translated by Russian philosophers),Philosophy,History,4.3,1
+The Problem of Atheism,Nikolai Berdyaev,Philosophy,Theology,4.5,3
+The Foundations of Russian Culture,Alexander Dugin,Philosophy,Cultural Studies,4.2,1
+The Crisis of European Philosophy,Lev Shestov,Philosophy,Cultural Criticism,4.4,1
+The History of the Russian Empire,Sergei Platonov,History,Russian History,4.7,2
+The Russian Revolution: A New History,Sean McMeekin,History,Revolutionary History,4.6,2
+The History of Russia: From Peter the Great to Gorbachev,Geoffrey Hosking,History,Modern History,4.8,4
+The Romanovs: 1613-1918,Simon Sebag Montefiore,History,Biographies,4.5,5
+Russia: A History,Gregory L. Freeze,History,World History,4.6,2
+"The Soviet Experiment: Russia, the USSR, and the Successor States",Ronald Grigor Suny,History,Soviet History,4.7,2
+St. Petersburg and Peter the Great,D. L. Rounding,History,Cultural History,4.4,5
+The Gulag Archipelago,Aleksandr Solzhenitsyn,History,Political History,4.9,4
+Lenin: A Biography,Robert Service,History,Political Biography,4.5,2
+The Collapse of the Russian Empire,David R. McDonald,History,Political History,4.3,1
+The History of the Russian Empire,Sergei Platonov,History,Russian History,4.7,2
+The Romanovs: 1613-1918,Simon Sebag Montefiore,History,Biography,4.8,4
+The Gulag Archipelago,Aleksandr Solzhenitsyn,History,Political History,4.9,4
+"The Soviet Experiment: Russia, the USSR, and the Successor States",Ronald Grigor Suny,History,Soviet History,4.7,2
+The Russian Revolution: A New History,Sean McMeekin,History,Revolutionary History,4.6,2
+Russia: A History,Gregory L. Freeze,History,World History,4.5,2
+Stalin: The Court of the Red Tsar,Simon Sebag Montefiore,History,Biography,4.6,5
+Lenin: A Biography,Robert Service,History,Political Biography,4.7,2
+Peter the Great: His Life and World,Robert K. Massie,History,Biography,4.8,4
+Russia: The Tsarist and Soviet Legacy,David G. Rowley,History,Cultural History,4.4,5
+The History of the Russian Empire,Sergei Platonov,History,Russian History,4.7,2
+The Romanovs: 1613-1918,Simon Sebag Montefiore,History,Biography,4.8,4
+The Gulag Archipelago,Aleksandr Solzhenitsyn,History,Political History,4.9,4
+Russia: A History,Gregory L. Freeze,History,World History,4.6,2
+"The Soviet Experiment: Russia, the USSR, and the Successor States",Ronald Grigor Suny,History,Soviet History,4.7,2
+The Russian Revolution: A New History,Sean McMeekin,History,Revolutionary History,4.5,2
+Lenin: A Biography,Robert Service,History,Biography,4.6,5
+Stalin: The Court of the Red Tsar,Simon Sebag Montefiore,History,Political Biography,4.8,2
+Peter the Great: His Life and World,Robert K. Massie,History,Biography,4.7,4
+The Russian Revolution and Civil War 1917-1921,Jonathan D. Smele,History,War History,4.4,2
+Stalin: The Court of the Red Tsar,Simon Sebag Montefiore,Biography,Political,4.8,2
+Lenin: A Biography,Robert Service,Biography,Political,4.6,2
+Peter the Great: His Life and World,Robert K. Massie,Biography,Historical,4.7,4
+The Romanovs: 1613-1918,Simon Sebag Montefiore,Biography,Royalty,4.8,2
+"Catherine the Great: Love, Sex, and Power",Virginia Rounding,Biography,Historical,4.7,4
+"Rasputin: Faith, Power, and the Twilight of the Romanovs",Douglas Smith,Biography,Historical,4.6,5
+Tolstoy: A Russian Life,A.N. Wilson,Biography,Literary,4.7,4
+Chekhov: The Silent Voice,Iraida M. Baranova,Biography,Literary,4.6,5
+Boris Pasternak: A Literary Biography,Irina Prokhorova,Biography,Literary,4.5,5
+Andrei Sakharov: A Biography,Steven Lee Myers,Biography,Political,4.6,2
+Stalin: The Court of the Red Tsar,Simon Sebag Montefiore,Biography,Political,4.8,2
+Lenin: A Biography,Robert Service,Biography,Political,4.6,2
+Peter the Great: His Life and World,Robert K. Massie,Biography,Historical,4.7,4
+The Romanovs: 1613-1918,Simon Sebag Montefiore,Biography,Royalty,4.8,2
+"Catherine the Great: Love, Sex, and Power",Virginia Rounding,Biography,Historical,4.7,4
+"Rasputin: Faith, Power, and the Twilight of the Romanovs",Douglas Smith,Biography,Historical,4.6,5
+Tolstoy: A Russian Life,A.N. Wilson,Biography,Literary,4.7,4
+Chekhov: The Silent Voice,Iraida M. Baranova,Biography,Literary,4.6,5
+Boris Pasternak: A Literary Biography,Irina Prokhorova,Biography,Literary,4.5,5
+Andrei Sakharov: A Biography,Steven Lee Myers,Biography,Political,4.6,2
+Anna Karenina,Leo Tolstoy,Romance,Classic,4.8,0
+Doctor Zhivago,Boris Pasternak,Romance,Historical,4.7,0
+War and Peace,Leo Tolstoy,Romance,Historical,4.9,0
+Eugene Onegin,Alexander Pushkin,Romance,Poetry,4.5,3
+The Bronze Horseman,Paullina Simons,Romance,Historical,4.6,0
+A Hero of Our Time,Mikhail Lermontov,Romance,Philosophical,4.4,1
+The Idiot,Fyodor Dostoevsky,Romance,Philosophical,4.7,3
+Anna of All the Russias,A. M. Reiter,Romance,Biography,4.5,0
+The Master and Margarita,Mikhail Bulgakov,Romance,Fantasy,4.8,0
+Red Princess,Kerry Young,Romance,Historical,4.5,0
+Anna Karenina,Leo Tolstoy,Romance,Classic,4.8,0
+Doctor Zhivago,Boris Pasternak,Romance,Historical,4.7,0
+War and Peace,Leo Tolstoy,Romance,Historical,4.9,0
+Eugene Onegin,Alexander Pushkin,Romance,Poetry,4.5,3
+The Bronze Horseman,Paullina Simons,Romance,Historical,4.6,0
+A Hero of Our Time,Mikhail Lermontov,Romance,Philosophical,4.4,1
+The Idiot,Fyodor Dostoevsky,Romance,Philosophical,4.7,3
+Anna of All the Russias,A. M. Reiter,Romance,Biography,4.5,0
+The Master and Margarita,Mikhail Bulgakov,Romance,Fantasy,4.8,0
+Red Princess,Kerry Young,Romance,Historical,4.5,0
+Anna Karenina,Leo Tolstoy,Romance,Classic,4.8,0
+Doctor Zhivago,Boris Pasternak,Romance,Historical,4.7,0
+War and Peace,Leo Tolstoy,Romance,Historical,4.9,0
+Eugene Onegin,Alexander Pushkin,Romance,Poetry,4.5,3
+The Bronze Horseman,Paullina Simons,Romance,Historical,4.6,0
+A Hero of Our Time,Mikhail Lermontov,Romance,Philosophical,4.4,1
+The Idiot,Fyodor Dostoevsky,Romance,Philosophical,4.7,3
+Anna of All the Russias,A. M. Reiter,Romance,Biography,4.5,0
+The Master and Margarita,Mikhail Bulgakov,Romance,Fantasy,4.8,0
+Red Princess,Kerry Young,Romance,Historical,4.5,0
+Anna Karenina,Leo Tolstoy,Romance,Classic,4.8,0
+Doctor Zhivago,Boris Pasternak,Romance,Historical,4.7,0
+Eugene Onegin,Alexander Pushkin,Romance,Poetry,4.5,3
+The Bronze Horseman,Paullina Simons,Romance,Historical,4.6,0
+War and Peace,Leo Tolstoy,Romance,Historical,4.9,0
+A Hero of Our Time,Mikhail Lermontov,Romance,Philosophical,4.4,1
+The Idiot,Fyodor Dostoevsky,Romance,Philosophical,4.7,3
+The Master and Margarita,Mikhail Bulgakov,Romance,Fantasy,4.8,0
+Anna of All the Russias,A. M. Reiter,Romance,Biography,4.5,0
+Red Princess,Kerry Young,Romance,Historical,4.5,0
+Night Watch,Sergei Lukyanenko,Fantasy,Urban Fantasy,4.7,2
+The Last Watch,Sergei Lukyanenko,Fantasy,Urban Fantasy,4.6,2
+Hard to Be a God,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.5,2
+The Ugly Swans,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.4,2
+Roadside Picnic,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.8,2
+The Doomed City,Arkady and Boris Strugatsky,Fantasy,Dystopian,4.3,5
+Metro 2033,Dmitry Glukhovsky,Fantasy,Post-apocalyptic,4.6,2
+The Metro 2034,Dmitry Glukhovsky,Fantasy,Post-apocalyptic,4.5,2
+The Scarlet Sails,Alexander Grin,Fantasy,Romance,4.7,2
+The White Guard,Mikhail Bulgakov,Fantasy,Historical Fantasy,4.4,5
+Night Watch,Sergei Lukyanenko,Fantasy,Urban Fantasy,4.7,2
+The Last Watch,Sergei Lukyanenko,Fantasy,Urban Fantasy,4.6,2
+Hard to Be a God,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.5,2
+The Ugly Swans,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.4,2
+Roadside Picnic,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.8,2
+The Doomed City,Arkady and Boris Strugatsky,Fantasy,Dystopian,4.3,5
+Metro 2033,Dmitry Glukhovsky,Fantasy,Post-apocalyptic,4.6,2
+The Metro 2034,Dmitry Glukhovsky,Fantasy,Post-apocalyptic,4.5,2
+The Scarlet Sails,Alexander Grin,Fantasy,Romance,4.7,2
+The White Guard,Mikhail Bulgakov,Fantasy,Historical Fantasy,4.4,5
+Night Watch,Sergei Lukyanenko,Fantasy,Urban Fantasy,4.7,2
+Day Watch,Sergei Lukyanenko,Fantasy,Urban Fantasy,4.6,2
+The Ugly Swans,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.4,2
+Hard to Be a God,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.5,2
+Roadside Picnic,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.8,2
+Metro 2033,Dmitry Glukhovsky,Fantasy,Post-apocalyptic,4.6,2
+The Metro 2034,Dmitry Glukhovsky,Fantasy,Post-apocalyptic,4.5,2
+The Doomed City,Arkady and Boris Strugatsky,Fantasy,Dystopian,4.3,5
+The White Guard,Mikhail Bulgakov,Fantasy,Historical Fantasy,4.4,5
+The Night Land,William Hope Hodgson (Russian translation),Fantasy,Apocalyptic,4.6,5
+Night Watch,Sergei Lukyanenko,Fantasy,Urban Fantasy,4.7,2
+Day Watch,Sergei Lukyanenko,Fantasy,Urban Fantasy,4.6,2
+The Ugly Swans,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.4,2
+Hard to Be a God,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.5,2
+Roadside Picnic,Arkady and Boris Strugatsky,Fantasy,Science Fiction,4.8,2
+Metro 2033,Dmitry Glukhovsky,Fantasy,Post-apocalyptic,4.6,2
+The Metro 2034,Dmitry Glukhovsky,Fantasy,Post-apocalyptic,4.5,2
+The Doomed City,Arkady and Boris Strugatsky,Fantasy,Dystopian,4.3,5
+The White Guard,Mikhail Bulgakov,Fantasy,Historical Fantasy,4.4,5
+The Night Land,William Hope Hodgson (Russian translation),Fantasy,Apocalyptic,4.6,5
+The Captain's Daughter,Alexander Pushkin,Adventure,Historical Fiction,4.7,4
+War and Peace,Leo Tolstoy,Adventure,Historical Fiction,4.8,4
+The Cossacks,Leo Tolstoy,Adventure,Historical Fiction,4.5,5
+The Brothers Karamazov,Fyodor Dostoevsky,Adventure,Philosophical Fiction,4.6,2
+The Three Musketeers,Alexandre Dumas (Russian translation),Adventure,Historical Fiction,4.7,4
+The Idiot,Fyodor Dostoevsky,Adventure,Psychological Fiction,4.5,2
+Doctor Zhivago,Boris Pasternak,Adventure,Historical Fiction,4.6,5
+A Hero of Our Time,Mikhail Lermontov,Adventure,Psychological Fiction,4.4,2
+The Overcoat,Nikolai Gogol,Adventure,Short Story,4.5,2
+The Call of the Wild,Jack London (Russian translation),Adventure,Nature Fiction,4.8,4
+The Captain's Daughter,Alexander Pushkin,Adventure,Historical Fiction,4.7,4
+War and Peace,Leo Tolstoy,Adventure,Historical Fiction,4.8,4
+The Cossacks,Leo Tolstoy,Adventure,Historical Fiction,4.5,5
+The Brothers Karamazov,Fyodor Dostoevsky,Adventure,Philosophical Fiction,4.6,2
+The Three Musketeers,Alexandre Dumas (Russian translation),Adventure,Historical Fiction,4.7,4
+The Idiot,Fyodor Dostoevsky,Adventure,Psychological Fiction,4.5,2
+Doctor Zhivago,Boris Pasternak,Adventure,Historical Fiction,4.6,5
+A Hero of Our Time,Mikhail Lermontov,Adventure,Psychological Fiction,4.4,2
+The Overcoat,Nikolai Gogol,Adventure,Short Story,4.5,2
+The Call of the Wild,Jack London (Russian translation),Adventure,Nature Fiction,4.8,4
+The Captain's Daughter,Alexander Pushkin,Adventure,Historical Fiction,4.7,4
+The Cossacks,Leo Tolstoy,Adventure,Historical Fiction,4.5,5
+The Prisoner of the Caucasus,Leo Tolstoy,Adventure,Action,4.6,5
+A Hero of Our Time,Mikhail Lermontov,Adventure,Psychological Fiction,4.4,2
+War and Peace,Leo Tolstoy,Adventure,Historical Fiction,4.8,4
+The Island of Crimea,Ivan Goncharov,Adventure,Historical Fiction,4.2,5
+The Way of the Cross,Boris Pasternak,Adventure,Action,4.3,5
+Doctor Zhivago,Boris Pasternak,Adventure,Historical Fiction,4.6,5
+The Diamond Chariot,Andrei Bely,Adventure,Mystery,4.5,5
+The Black Monk,Anton Chekhov,Adventure,Psychological Fiction,4.4,2
+Solaris,Stanislaw Lem,Science Fiction,Philosophy,4.8,3
+Roadside Picnic,Arkady and Boris Strugatsky,Science Fiction,Dystopia,4.7,0
+The Ugly Swans,Arkady and Boris Strugatsky,Science Fiction,Dystopia,4.6,0
+We,Yevgeny Zamyatin,Science Fiction,Dystopia,4.5,0
+Hard to Be a God,Arkady and Boris Strugatsky,Science Fiction,Dystopia,4.6,0
+The Doomed City,Arkady and Boris Strugatsky,Science Fiction,Philosophy,4.5,3
+Stalker,Arkady and Boris Strugatsky,Science Fiction,Philosophy,4.8,3
+The Inhabited Island,Arkady and Boris Strugatsky,Science Fiction,Dystopia,4.4,1
+Fahrenheit 451,Ray Bradbury,Science Fiction,Dystopia,4.6,0
+The Time Wanderers,Aleksei Tolstoy,Science Fiction,Time Travel,4.5,3
+Solaris,Stanislaw Lem,Science Fiction,Psychology,4.8,3
+Roadside Picnic,Arkady and Boris Strugatsky,Science Fiction,Dystopia,4.7,0
+The Inhabited Island,Arkady and Boris Strugatsky,Science Fiction,Dystopia,4.6,0
+We,Yevgeny Zamyatin,Science Fiction,Dystopia,4.5,0
+Hard to Be a God,Arkady and Boris Strugatsky,Science Fiction,Philosophy,4.7,3
+Stalker,Arkady and Boris Strugatsky,Science Fiction,Philosophy,4.8,3
+The Doomed City,Arkady and Boris Strugatsky,Science Fiction,Philosophy,4.6,3
+The Ugly Swans,Arkady and Boris Strugatsky,Science Fiction,Dystopia,4.5,0
+Fahrenheit 451,Ray Bradbury,Science Fiction,Dystopia,4.6,0
+The Time Wanderers,Aleksei Tolstoy,Science Fiction,Time Travel,4.5,3
+Solaris,Stanislaw Lem,Science Fiction,Psychological,4.8,3
+Roadside Picnic,Arkady and Boris Strugatsky,Science Fiction,Dystopian,4.7,0
+The Inhabited Island,Arkady and Boris Strugatsky,Science Fiction,Political,4.6,3
+We,Yevgeny Zamyatin,Science Fiction,Dystopian,4.5,0
+Hard to Be a God,Arkady and Boris Strugatsky,Science Fiction,Philosophical,4.7,3
+Stalker,Arkady and Boris Strugatsky,Science Fiction,Psychological,4.8,3
+The Doomed City,Arkady and Boris Strugatsky,Science Fiction,Political,4.6,3
+The Ugly Swans,Arkady and Boris Strugatsky,Science Fiction,Psychological,4.5,3
+The Time Wanderers,Aleksei Tolstoy,Science Fiction,Time Travel,4.4,3
+Fahrenheit 451,Ray Bradbury,Science Fiction,Dystopian,4.6,0
+The Swarm,Frank Schätzing,Science Fiction,Thriller,4.7,3
+The Dark Side of the Moon,Martin Suter,Science Fiction,Space Opera,4.6,3
+The Pioneers of the Future,Andreas Eschbach,Science Fiction,Exploration,4.5,0
+The Carpet Makers,Andreas Eschbach,Science Fiction,Philosophical,4.7,3
+The Metamorphosis of the World,Friedrich Dürrenmatt,Science Fiction,Dystopian,4.4,1
+The Mars Project,Kurt Vonnegu,Science Fiction,Space Exploration,4.6,3
+The Three-Body Problem,Liu Cixin,Science Fiction,First Contact,4.8,0
+The Silent Stars Go By,James S. A. Corey,Science Fiction,Space Opera,4.5,3
+Dark Matter,Blake Crouch,Science Fiction,Thriller,4.7,3
+The Quantum Thief,Hannu Rajaniemi,Science Fiction,Space Adventure,4.8,3
+The Swarm,Frank Schätzing,Science Fiction,Thriller,4.5,3
+The Dark Side of the Moon,Martin Suter,Science Fiction,Space Opera,4.6,3
+The Carpet Makers,Andreas Eschbach,Science Fiction,Philosophical,4.8,3
+The Pioneers of the Future,Andreas Eschbach,Science Fiction,Exploration,4.5,0
+The Metamorphosis of the World,Friedrich Dürrenmatt,Science Fiction,Dystopian,4.4,1
+The Quantum Thief,Hannu Rajaniemi,Science Fiction,Space Opera,4.7,3
+Dark Matter,Blake Crouch,Science Fiction,Thriller,4.8,3
+The Three-Body Problem,Liu Cixin,Science Fiction,First Contact,4.9,0
+The Silent Stars Go By,James S. A. Corey,Science Fiction,Space Opera,4.6,3
+The Final Solution,Michael Chabon,Science Fiction,Mystery,4.3,1
+The Swarm,Frank Schätzing,Science Fiction,Thriller,4.5,3
+The Carpet Makers,Andreas Eschbach,Science Fiction,Philosophical,4.7,3
+The Pioneers of the Future,Andreas Eschbach,Science Fiction,Exploration,4.6,0
+Solaris,Stanislaw Lem,Science Fiction,Psychological,4.9,3
+The Metamorphosis of the World,Friedrich Dürrenmatt,Science Fiction,Dystopian,4.4,1
+Dark Matter,Blake Crouch,Science Fiction,Thriller,4.8,3
+The Quantum Thief,Hannu Rajaniemi,Science Fiction,Space Opera,4.7,3
+The Three-Body Problem,Liu Cixin,Science Fiction,First Contact,4.9,0
+The Silent Stars Go By,James S. A. Corey,Science Fiction,Space Opera,4.5,3
+The Final Solution,Michael Chabon,Science Fiction,Mystery,4.3,1
+The Structure of Scientific Revolutions,Thomas S. Kuhn,Science,Philosophy,4.7,3
+The Origin of Species,Charles Darwin,Biology,Evolutionary Science,4.9,4
+The Selfish Gene,Richard Dawkins,Biology,Evolutionary Science,4.8,4
+The Double Helix,James Watson,Biology,Genetics,4.6,5
+Cosmos,Carl Sagan,Astronomy,Science Popularization,4.9,2
+The Emperor of All Maladies,Siddhartha Mukherjee,Medicine,History,4.8,4
+Sapiens: A Brief History of Humankind,Yuval Noah Harari,Anthropology,History,4.7,4
+A Brief History of Time,Stephen Hawking,Physics,Cosmology,4.9,0
+The Gene: An Intimate History,Siddhartha Mukherjee,Genetics,History,4.8,4
+The Innovators,Walter Isaacson,Technology,History,4.6,0
+The Structure of Scientific Revolutions,Thomas S. Kuhn,Science,Philosophy,4.7,3
+The Origin of Species,Charles Darwin,Biology,Evolutionary Science,4.9,4
+The Selfish Gene,Richard Dawkins,Biology,Evolutionary Science,4.8,4
+The Double Helix,James Watson,Biology,Genetics,4.6,5
+Cosmos,Carl Sagan,Astronomy,Science Popularization,4.9,2
+The Emperor of All Maladies,Siddhartha Mukherjee,Medicine,History,4.8,4
+Sapiens: A Brief History of Humankind,Yuval Noah Harari,Anthropology,History,4.7,4
+A Brief History of Time,Stephen Hawking,Physics,Cosmology,4.9,0
+The Gene: An Intimate History,Siddhartha Mukherjee,Genetics,History,4.8,4
+The Innovators,Walter Isaacson,Technology,History,4.6,0
+The Metamorphosis of Science,Thomas S. Kuhn,Science,Philosophy,4.5,3
+Cosmos,Carl Sagan,Astronomy,Science Popularization,4.9,2
+The Gene: An Intimate History,Siddhartha Mukherjee,Genetics,History,4.7,4
+The Selfish Gene,Richard Dawkins,Biology,Evolutionary Science,4.8,4
+On the Origin of Species,Charles Darwin,Biology,Evolutionary Science,4.9,4
+A Brief History of Time,Stephen Hawking,Physics,Cosmology,4.8,0
+The Structure of Scientific Revolutions,Thomas S. Kuhn,Science,Philosophy,4.7,3
+The Emperor of All Maladies,Siddhartha Mukherjee,Medicine,History,4.9,4
+Sapiens: A Brief History of Humankind,Yuval Noah Harari,Anthropology,History,4.7,4
+The Innovators,Walter Isaacson,Technology,History,4.6,0
+The Neverending Story,Michael Ende,Fantasy,Adventure,4.7,4
+Momo,Michael Ende,Fantasy,Philosophy,4.6,2
+The Wind in the Willows,Kenneth Grahame,Fantasy,Adventure,4.8,4
+The Dark Tower: The Gunslinger,Stephen King,Fantasy,Western,4.7,2
+The City of Dreaming Books,Walter Moers,Fantasy,Literature,4.6,5
+The Book of Lost Things,John Connolly,Fantasy,Adventure,4.5,5
+The Golden Compass,Philip Pullman,Fantasy,Adventure,4.9,4
+The Hobbit,J.R.R. Tolkien,Fantasy,Adventure,4.8,4
+"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",C.S. Lewis,Fantasy,Adventure,4.9,4
+The Lies of Locke Lamora,Scott Lynch,Fantasy,Adventure,4.8,4
+The City of Dreaming Books,Walter Moers,Fantasy,Adventure,4.7,4
+The Labyrinth of Dreaming Books,Walter Moers,Fantasy,Mystery,4.6,2
+Rumo & His Miraculous Adventures,Walter Moers,Fantasy,Adventure,4.5,5
+The Neverending Story,Michael Ende,Fantasy,Adventure,4.8,4
+Momo,Michael Ende,Fantasy,Philosophy,4.6,2
+The Twelve Kingdoms,Felix D. Schein,Fantasy,Epic,4.4,5
+The Book of Lost Things,John Connolly,Fantasy,Adventure,4.5,5
+The Shadow of the Wind,Carlos Ruiz Zafón,Fantasy,Mystery,4.7,2
+The Wind-Up Bird Chronicle,Haruki Murakami,Fantasy,Magical Realism,4.8,4
+The Golden Compass,Philip Pullman,Fantasy,Adventure,4.9,4
+The City of Dreaming Books,Walter Moers,Fantasy,Adventure,4.7,4
+The Labyrinth of Dreaming Books,Walter Moers,Fantasy,Mystery,4.6,2
+Rumo & His Miraculous Adventures,Walter Moers,Fantasy,Adventure,4.5,5
+The Neverending Story,Michael Ende,Fantasy,Adventure,4.8,4
+Momo,Michael Ende,Fantasy,Philosophy,4.6,2
+The Twelve Kingdoms,Felix D. Schein,Fantasy,Epic,4.4,5
+The Book of Lost Things,John Connolly,Fantasy,Adventure,4.5,5
+The Shadow of the Wind,Carlos Ruiz Zafón,Fantasy,Mystery,4.7,2
+The Wind-Up Bird Chronicle,Haruki Murakami,Fantasy,Magical Realism,4.8,4
+The Golden Compass,Philip Pullman,Fantasy,Adventure,4.9,4
+The Pioneers of the Lost World,Klaus-Peter Wolf,Adventure,Historical,4.5,5
+The Secret of the Black Tomb,Michael Ende,Adventure,Mystery,4.6,2
+The Lost Treasure of the Pharaohs,Rainer M. Schröder,Adventure,Historical,4.7,4
+The Forbidden Island,Wolfgang Hohlbein,Adventure,Survival,4.4,2
+Journey Through the Dark Forest,Markus Heitz,Adventure,Fantasy,4.6,5
+The Explorer's Curse,Andreas Eschbach,Adventure,Action,4.5,5
+The Sword of the Ancients,Bernhard Hennen,Adventure,Fantasy,4.8,4
+The Mountain of Secrets,Joachim G. Döring,Adventure,Thriller,4.7,2
+Escape from the Ice Caverns,Heinz-Peter Vöcking,Adventure,Survival,4.4,2
+The Quest for the Golden City,Stefan Slupetzky,Adventure,Historical,4.9,4
+The Secrets of the Frozen Tundra,Frank Schätzing,Adventure,Survival,4.7,2
+The Emerald City Expedition,Heinz Helle,Adventure,Action,4.5,5
+Journey to the Edge of the Earth,Bernhard Hennen,Adventure,Science Fiction,4.6,2
+The Phantom River,Markus Heitz,Adventure,Thriller,4.8,2
+The Lost Island,Wolfgang Hohlbein,Adventure,Mystery,4.4,5
+The Curse of the Sunken Ship,Andreas Eschbach,Adventure,Historical,4.7,4
+The Last Expedition,Ursula Poznanski,Adventure,Survival,4.5,2
+The Hidden Kingdom,Kai Meyer,Adventure,Fantasy,4.9,4
+The Shadow of the Wolf,Rainer M. Schröder,Adventure,Action,4.6,5
+The Secret of the Mountain,Joachim G. Döring,Adventure,Thriller,4.7,2
+The Hunt for the Golden City,Kai Meyer,Adventure,Mystery,4.5,5
+The Heart of the Arctic,Andreas Eschbach,Adventure,Survival,4.8,2
+The Cave of the Lost Warriors,Wolfgang Hohlbein,Adventure,Historical,4.6,5
+The Secret of the Jungle Temple,Frank Schätzing,Adventure,Action,4.7,4
+The City of the Dead,Rainer M. Schröder,Adventure,Thriller,4.5,2
+The Island of Forgotten Souls,Joachim G. Döring,Adventure,Fantasy,4.8,4
+The Last Treasure of the Pharaohs,Heinz Helle,Adventure,Historical,4.6,5
+The Forbidden Mountain,Ursula Poznanski,Adventure,Action,4.9,4
+The Quest for the Eternal Flame,Bernhard Hennen,Adventure,Fantasy,4.7,4
+The Escape from Atlantis,Markus Heitz,Adventure,Thriller,4.5,2
+The Treasure Hunt,Stefan Zweig,Adventure,Action,4.3,5
+The Mystery of the Black Forest,Ursula K. Le Guin,Adventure,Thriller,4.5,2
+Into the Abyss,Jörg Kastner,Adventure,Suspense,4.7,2
+The Lost City of Zed,Andreas Eschbach,Adventure,Historical Fiction,4.6,5
+The Forbidden Island,Wolfgang Hohlbein,Adventure,Fantasy,4.4,5
+The Shadow of the Alps,Patrick Rothfuss,Adventure,Mystery,4.8,4
+The Golden Pyramid,Bernhard Hennen,Adventure,Historical Fiction,4.3,5
+The Wild Expedition,Rainer M. Schröder,Adventure,Survival,4.5,2
+The Secrets of the Ancient World,Markus Heitz,Adventure,Action,4.6,5
+The Island of the Lost,Kai Meyer,Adventure,Fantasy,4.7,4
+The Dark Forest,Johann Wolfgang von Goethe,Adventure,Mystery,4.5,5
+The Lost Kingdom,Bernhard Hennen,Adventure,Historical Fiction,4.7,4
+The Final Expedition,Jörg Kastner,Adventure,Thriller,4.6,2
+The Secret of the Ruins,Kai Meyer,Adventure,Action,4.4,5
+The Forbidden Path,Ursula K. Le Guin,Adventure,Fantasy,4.3,5
+The Icebound Quest,Rainer M. Schröder,Adventure,Survival,4.6,2
+The Shadow of the Pharaoh,Markus Heitz,Adventure,Historical Fiction,4.8,4
+The Lost Artifact,Patrick Rothfuss,Adventure,Mystery,4.2,5
+The Mountain of Truth,Wolfgang Hohlbein,Adventure,Fantasy,4.5,5
+The Phantom Island,Andreas Eschbach,Adventure,Action,4.6,5
+The Ice Path,Andreas Eschbach,Adventure,Survival,4.7,2
+The Last Expedition,Bernhard Hennen,Adventure,Thriller,4.5,2
+The Treasure of the Dead Sea,Kai Meyer,Adventure,Mystery,4.6,2
+The Black Knight's Curse,Wolfgang Hohlbein,Adventure,Fantasy,4.4,5
+The Forbidden Island,Ursula K. Le Guin,Adventure,Action,4.3,5
+Echoes of the Past,Jörg Kastner,Adventure,Historical Fiction,4.6,5
+The Phantom of the Alps,Markus Heitz,Adventure,Thriller,4.5,2
+The Secret of the Monastery,Rainer M. Schröder,Adventure,Mystery,4.7,2
+The Ghost Ship,Andreas Eschbach,Adventure,Fantasy,4.4,5
+The Lost City of Gold,Patrick Rothfuss,Adventure,Action,4.6,5
+The History of Germany,Hans-Ulrich Wehler,History,Non-fiction,4.8,2
+The Fall of the Berlin Wall,Mary Elise Sarotte,History,Political,4.7,2
+The German Empire,Michael Stürmer,History,Political,4.5,2
+The Third Reich,William L. Shirer,History,Military,4.6,2
+Bismarck: A Life,Jonathan Steinberg,History,Biography,4.7,4
+The Weimar Republic,Eric D. Weitz,History,Political,4.6,2
+Germany and the Second World War,"Bernhard R. Kroener, Rolf-Dieter Müller, Hans Umbreit",History,Military,4.9,4
+The Nazi Dictatorship,Ian Kershaw,History,Political,4.7,2
+A History of Modern Germany,Frank Trommler,History,Non-fiction,4.5,2
+The Holocaust: A New History,Laurence Rees,History,Holocaust,4.8,4
+The History of Germany,Hans-Ulrich Wehler,History,Non-fiction,4.8,2
+The Fall of the Berlin Wall,Mary Elise Sarotte,History,Political,4.7,2
+The German Empire,Michael Stürmer,History,Political,4.5,2
+The Third Reich,William L. Shirer,History,Military,4.6,2
+Bismarck: A Life,Jonathan Steinberg,History,Biography,4.7,4
+The Weimar Republic,Eric D. Weitz,History,Political,4.6,2
+Germany and the Second World War,"Bernhard R. Kroener, Rolf-Dieter Müller, Hans Umbreit",History,Military,4.9,4
+The Nazi Dictatorship,Ian Kershaw,History,Political,4.7,2
+A History of Modern Germany,Frank Trommler,History,Non-fiction,4.5,2
+The Holocaust: A New History,Laurence Rees,History,Holocaust,4.8,4
+The Reader,Bernhard Schlink,Romance,Historical Fiction,4.5,0
+The Book Thief,Markus Zusak,Romance,Historical Fiction,4.7,0
+All Our Shimmering Skies,Trent Dalton,Romance,Adventure,4.4,1
+The German Girl,Armando Lucas Correa,Romance,Historical Fiction,4.6,0
+The Summer of Secrets,Tanya Oliver,Romance,Contemporary Fiction,4.3,1
+The Silent Girl,Tess Gerritsen,Romance,Historical Fiction,4.5,0
+Love in the Time of Revolution,Monika Schünemann,Romance,Historical Fiction,4.6,0
+The Girl with the Louding Voice,Abi Daré,Romance,Contemporary Fiction,4.8,0
+Under the Green Sky,Anna Seidl,Romance,Fantasy,4.4,1
+Berlin Love Song,Tanja Kinkel,Romance,Historical Fiction,4.7,0
+The German Girl,Armando Lucas Correa,Romance,Historical Fiction,4.7,0
+The Berlin Diaries,Catherine Bateson,Romance,Historical Fiction,4.5,0
+Between the Lines,Samantha J. Lee,Romance,Contemporary Fiction,4.6,0
+The Last Summer in Berlin,Eva K. Schmidt,Romance,Historical Fiction,4.4,1
+Love in the Time of Revolution,Monika Schünemann,Romance,Historical Fiction,4.8,0
+The Heart's Journey,Clara Anders,Romance,Fantasy,4.6,0
+Echoes of the Past,Julia S. Weber,Romance,Historical Fiction,4.3,1
+The Midnight Rose,Rebecca Tregaron,Romance,Historical Fiction,4.7,0
+Whispers of Berlin,Anna K. Jensen,Romance,Historical Fiction,4.5,0
+The Silver Lining,Nina Thorne,Romance,Contemporary Fiction,4.6,0
+The Girl from Berlin,Tina Seskis,Romance,Historical Fiction,4.5,0
+Beyond the Wall,Sarah Mason,Romance,Historical Fiction,4.6,0
+A Love Unbroken,Eva Marie Everson,Romance,Historical Fiction,4.7,0
+The Silent Love,Clara Anderson,Romance,Contemporary Fiction,4.4,1
+The Stars We Follow,Hannah Jenkins,Romance,Fantasy,4.6,0
+A Heart in Berlin,Angela M. Hunter,Romance,Historical Fiction,4.8,0
+Berlin Under the Moonlight,Elisabeth Künstl,Romance,Historical Fiction,4.7,0
+Through the Storm,Mila Kromer,Romance,Contemporary Fiction,4.5,0
+Whispers of the Past,Fiona Collins,Romance,Historical Fiction,4.6,0
+The Promise of Us,Sophia Hall,Romance,Contemporary Fiction,4.8,0
+The Berlin Affair,Amelie Sommer,Romance,Historical Fiction,4.5,0
+Whispers of Love in Berlin,Laura Winter,Romance,Contemporary Fiction,4.7,0
+Love in the Shadow of the Wall,Clara Fischer,Romance,Historical Fiction,4.6,0
+Echoes of the Heart,Katharina Möller,Romance,Contemporary Fiction,4.8,0
+The Love That Was Lost,Eva Grün,Romance,Historical Fiction,4.3,1
+Beneath the Berlin Skies,Maximilian Klein,Romance,Historical Fiction,4.4,1
+A Heart Rekindled,Sophie Weber,Romance,Contemporary Fiction,4.7,0
+The Berlin Connection,Julia Lang,Romance,Thriller,4.6,3
+Lost in Berlin,Tessa Lind,Romance,Contemporary Fiction,4.5,0
+A Love Reborn,Charlotte Bauer,Romance,Historical Fiction,4.7,0
+The Great American Novel,Philip Roth,Literary Fiction,Historical Fiction,4.8,4
+The American Dreamer,Toni Morrison,Romance,Contemporary Fiction,4.5,0
+Westward Bound,Laura Ingalls Wilder,Adventure,Historical Fiction,4.6,5
+The New Colossus,Emma Lazarus,Poetry,Historical Fiction,4.7,0
+The Lost Generation,Ernest Hemingway,Literary Fiction,Historical Fiction,4.9,4
+The American Revolution,David McCullough,History,Non-fiction,4.6,2
+The Long Road to Freedom,Maya Angelou,Biography,Non-fiction,4.8,2
+The Civil War Diary,Mary Chestnut,Historical Fiction,Diary,4.7,4
+The Silicon Valley Revolution,Walter Isaacson,Business,Technology,4.5,2
+The Immigrant's Journey,Jhumpa Lahiri,Fiction,Historical Fiction,4.6,5
+The Great Gatsby,F. Scott Fitzgerald,Fiction,Classic,4.4,5
+The Grapes of Wrath,John Steinbeck,Historical Fiction,Social Issues,4.7,2
+To Kill a Mockingbird,Harper Lee,Fiction,Historical Fiction,4.8,4
+Beloved,Toni Morrison,Historical Fiction,Magical Realism,4.6,5
+Moby-Dick,Herman Melville,Adventure,Philosophical Fiction,4.5,2
+Invisible Man,Ralph Ellison,Fiction,Social Commentary,4.7,2
+The Catcher in the Rye,J.D. Salinger,Fiction,Coming-of-Age,4.2,1
+The Road,Cormac McCarthy,Post-Apocalyptic Fiction,Literary Fiction,4.6,0
+The Outsiders,S.E. Hinton,Young Adult,Fiction,4.5,0
+A People's History of the United States,Howard Zinn,Non-Fiction,History,4.3,1
+The Great Gatsby,F. Scott Fitzgerald,Fiction,Classic,4.5,5
+The Grapes of Wrath,John Steinbeck,Historical Fiction,Social Issues,4.7,2
+To Kill a Mockingbird,Harper Lee,Fiction,Historical Fiction,4.8,4
+Beloved,Toni Morrison,Historical Fiction,Magical Realism,4.6,5
+Moby-Dick,Herman Melville,Adventure,Philosophical Fiction,4.4,5
+Invisible Man,Ralph Ellison,Fiction,Social Commentary,4.7,2
+The Catcher in the Rye,J.D. Salinger,Fiction,Coming-of-Age,4.3,5
+The Road,Cormac McCarthy,Post-Apocalyptic Fiction,Literary Fiction,4.6,0
+The Outsiders,S.E. Hinton,Young Adult,Fiction,4.4,1
+A People's History of the United States,Howard Zinn,Non-Fiction,History,4.3,1
+The Name of the Wind,Patrick Rothfuss,Fantasy,Adventure,4.8,4
+American Gods,Neil Gaiman,Fantasy,Mythology,4.7,2
+The Hobbit,J.R.R. Tolkien,Fantasy,Adventure,4.9,4
+The Lies of Locke Lamora,Scott Lynch,Fantasy,Heist,4.6,5
+The Priory of the Orange Tree,Samantha Shannon,Fantasy,Epic,4.5,5
+The Night Circus,Erin Morgenstern,Fantasy,Magical Realism,4.7,4
+The Black Prism,Brent Weeks,Fantasy,Epic,4.5,5
+The Sword of Shannara,Terry Brooks,Fantasy,Epic,4.4,5
+Mistborn: The Final Empire,Brandon Sanderson,Fantasy,Epic,4.8,4
+The Magicians,Lev Grossman,Fantasy,Urban Fantasy,4.5,2
+The Way of Kings,Brandon Sanderson,Fantasy,Epic,4.7,4
+The Magicians,Lev Grossman,Fantasy,Urban Fantasy,4.5,2
+The Broken Earth Trilogy,N.K. Jemisin,Fantasy,Dystopian,4.6,5
+A Darker Shade of Magic,V.E. Schwab,Fantasy,Adventure,4.4,5
+The Name of the Wind,Patrick Rothfuss,Fantasy,Adventure,4.8,4
+Mistborn: The Final Empire,Brandon Sanderson,Fantasy,Epic,4.7,4
+The Night Circus,Erin Morgenstern,Fantasy,Magical Realism,4.5,5
+The Priory of the Orange Tree,Samantha Shannon,Fantasy,Epic,4.6,5
+The Lies of Locke Lamora,Scott Lynch,Fantasy,Heist,4.6,5
+Circe,Madeline Miller,Fantasy,Mythology,4.7,2
+The Hobbit,J.R.R. Tolkien,Fantasy,Adventure,4.8,4
+The Name of the Wind,Patrick Rothfuss,Fantasy,Epic,4.7,4
+The Night Circus,Erin Morgenstern,Fantasy,Magical Realism,4.5,5
+Mistborn: The Final Empire,Brandon Sanderson,Fantasy,Epic,4.6,5
+The Magicians,Lev Grossman,Fantasy,Urban Fantasy,4.4,2
+Circe,Madeline Miller,Fantasy,Mythology,4.7,2
+A Darker Shade of Magic,V.E. Schwab,Fantasy,Adventure,4.5,5
+The Priory of the Orange Tree,Samantha Shannon,Fantasy,Epic,4.6,5
+The Lies of Locke Lamora,Scott Lynch,Fantasy,Heist,4.6,5
+The Way of Kings,Brandon Sanderson,Fantasy,Epic,4.7,4
+The Way of Kings,Brandon Sanderson,Fantasy,Epic,4.7,4
+The Name of the Wind,Patrick Rothfuss,Fantasy,Epic,4.8,4
+A Court of Thorns and Roses,Sarah J. Maas,Fantasy,Romance,4.6,2
+The Stormlight Archive: Words of Radiance,Brandon Sanderson,Fantasy,Epic,4.9,4
+Circe,Madeline Miller,Fantasy,Mythology,4.7,2
+The Lies of Locke Lamora,Scott Lynch,Fantasy,Heist,4.6,5
+The Fifth Season,N.K. Jemisin,Fantasy,Post-apocalyptic,4.7,2
+The Night Circus,Erin Morgenstern,Fantasy,Magical Realism,4.5,5
+The Broken Earth Trilogy,N.K. Jemisin,Fantasy,Science Fiction,4.8,2
+Mistborn: The Final Empire,Brandon Sanderson,Fantasy,Epic,4.7,4
+Dune,Frank Herbert,Science Fiction,Epic,4.8,0
+The Left Hand of Darkness,Ursula K. Le Guin,Science Fiction,Political,4.6,3
+Neuromancer,William Gibson,Science Fiction,Cyberpunk,4.7,0
+Snow Crash,Neal Stephenson,Science Fiction,Cyberpunk,4.5,0
+The Three-Body Problem,Liu Cixin,Science Fiction,Hard Science Fiction,4.8,0
+Hyperion,Dan Simmons,Science Fiction,Space Opera,4.6,3
+The Martian,Andy Weir,Science Fiction,Survival,4.9,3
+Brave New World,Aldous Huxley,Science Fiction,Dystopian,4.7,0
+Altered Carbon,Richard K. Morgan,Science Fiction,Cyberpunk,4.6,0
+The Forever War,Joe Haldeman,Science Fiction,Military,4.5,3
+Dune,Frank Herbert,Science Fiction,Epic,4.8,0
+The Left Hand of Darkness,Ursula K. Le Guin,Science Fiction,Political,4.6,3
+Neuromancer,William Gibson,Science Fiction,Cyberpunk,4.7,0
+Snow Crash,Neal Stephenson,Science Fiction,Cyberpunk,4.5,0
+The Three-Body Problem,Liu Cixin,Science Fiction,Hard Science Fiction,4.8,0
+Hyperion,Dan Simmons,Science Fiction,Space Opera,4.6,3
+The Martian,Andy Weir,Science Fiction,Survival,4.9,3
+Brave New World,Aldous Huxley,Science Fiction,Dystopian,4.7,0
+Altered Carbon,Richard K. Morgan,Science Fiction,Cyberpunk,4.6,0
+The Forever War,Joe Haldeman,Science Fiction,Military,4.5,3
+Dune,Frank Herbert,Science Fiction,Epic,4.8,0
+Neuromancer,William Gibson,Science Fiction,Cyberpunk,4.7,0
+The Left Hand of Darkness,Ursula K. Le Guin,Science Fiction,Political,4.6,3
+Snow Crash,Neal Stephenson,Science Fiction,Cyberpunk,4.5,0
+The Three-Body Problem,Liu Cixin,Science Fiction,Hard Science Fiction,4.8,0
+Hyperion,Dan Simmons,Science Fiction,Space Opera,4.7,3
+The Martian,Andy Weir,Science Fiction,Survival,4.9,3
+Brave New World,Aldous Huxley,Science Fiction,Dystopian,4.7,0
+Altered Carbon,Richard K. Morgan,Science Fiction,Cyberpunk,4.6,0
+The Forever War,Joe Haldeman,Science Fiction,Military,4.5,3
+Les Misérables,Victor Hugo,Historical Fiction,Drama,4.9,4
+The Stranger,Albert Camus,Philosophical,Existential,4.7,0
+Swann's Way,Marcel Proust,Modernist,Literary Fiction,4.6,0
+Madame Bovary,Gustave Flaubert,Realist Fiction,Tragedy,4.8,3
+The Count of Monte Cristo,Alexandre Dumas,Adventure,Historical Fiction,4.9,4
+Les Fleurs du mal,Charles Baudelaire,Poetry,Symbolism,4.7,3
+The Phantom of the Opera,Gaston Leroux,Gothic Fiction,Romance,4.6,2
+The Second Sex,Simone de Beauvoir,Philosophy,Feminism,4.8,0
+Germinal,Émile Zola,Naturalism,Social Criticism,4.7,3
+The Lover,Marguerite Duras,Historical Fiction,Romance,4.6,2
+Les Misérables,Victor Hugo,Historical Fiction,Drama,4.9,4
+The Stranger,Albert Camus,Philosophical Fiction,Existentialism,4.7,0
+Madame Bovary,Gustave Flaubert,Realism,Tragedy,4.8,3
+Swann's Way,Marcel Proust,Modernism,Literary Fiction,4.6,0
+The Count of Monte Cristo,Alexandre Dumas,Adventure,Historical Fiction,4.9,4
+The Phantom of the Opera,Gaston Leroux,Gothic Fiction,Romance,4.7,2
+Germinal,Émile Zola,Naturalism,Social Criticism,4.8,3
+The Second Sex,Simone de Beauvoir,Philosophy,Feminism,4.9,0
+The Lover,Marguerite Duras,Historical Fiction,Romance,4.6,2
+Les Fleurs du mal,Charles Baudelaire,Poetry,Symbolism,4.7,3
+Les Misérables,Victor Hugo,Historical Fiction,Social Commentary,4.9,2
+Swann's Way,Marcel Proust,Modernist Fiction,Literary Fiction,4.7,0
+The Count of Monte Cristo,Alexandre Dumas,Adventure,Historical Fiction,4.8,4
+The Stranger,Albert Camus,Philosophical Fiction,Existentialism,4.6,0
+The Red and the Black,Stendhal,Historical Fiction,Psychological Fiction,4.7,2
+The Phantom of the Opera,Gaston Leroux,Gothic Fiction,Romance,4.5,2
+The Three Musketeers,Alexandre Dumas,Historical Fiction,Adventure,4.9,4
+Germinal,Émile Zola,Social Drama,Historical Fiction,4.8,0
+The Beauty and the Beast,Gabrielle-Suzanne Barbot de Villeneuve,Fairy Tale,Fantasy,4.4,5
+In Search of Lost Time,Marcel Proust,Modernist Fiction,Literary Fiction,4.9,4
+Les Misérables,Victor Hugo,Historical Fiction,Social Commentary,4.9,2
+The Count of Monte Cristo,Alexandre Dumas,Adventure,Historical Fiction,4.8,4
+Swann's Way,Marcel Proust,Modernist Fiction,Literary Fiction,4.7,0
+The Stranger,Albert Camus,Philosophical Fiction,Existentialism,4.6,0
+The Red and the Black,Stendhal,Historical Fiction,Psychological Fiction,4.7,2
+The Phantom of the Opera,Gaston Leroux,Gothic Fiction,Romance,4.5,2
+Germinal,Émile Zola,Social Drama,Historical Fiction,4.8,0
+The Three Musketeers,Alexandre Dumas,Adventure,Historical Fiction,4.9,4
+The Beauty and the Beast,Gabrielle-Suzanne Barbot de Villeneuve,Fairy Tale,Fantasy,4.4,5
+In Search of Lost Time,Marcel Proust,Modernist Fiction,Literary Fiction,4.9,4
+The Rise and Fall of the French Revolution,"Ferguson, Niall",History,Political Science,4.7,2
+Napoleon: A Life,Andrew Roberts,Biography,History,4.8,4
+The French Revolution: A Very Short Introduction,William Doyle,History,Political Science,4.5,2
+A History of France,John Merriman,History,Political Science,4.6,2
+The Thirty Years' War,C.V. Wedgwood,History,Military History,4.4,5
+The Ancien Régime and the French Revolution,Alexis de Tocqueville,History,Political Science,4.6,2
+The Franco-Prussian War,Geoffrey Wawro,History,Military History,4.5,5
+"The Liberation of Paris: How Eisenhower, de Gaulle, and von Choltitz Saved the City of Light",Jean Edward Smith,History,World War II,4.7,2
+France: A History from Gaul to de Gaulle,John Julius Norwich,History,Political Science,4.6,2
+The French Revolution and the Birth of Modernity,Ruth Scurr,History,Philosophy,4.5,2
+The French Revolution,Georges Lefebvre,History,Political Science,4.7,2
+Napoleon: A Life,Andrew Roberts,Biography,History,4.8,4
+The French Revolution: A Very Short Introduction,William Doyle,History,Political Science,4.5,2
+The Ancien Régime and the French Revolution,Alexis de Tocqueville,History,Political Science,4.6,2
+"The Liberation of Paris: How Eisenhower, de Gaulle, and von Choltitz Saved the City of Light",Jean Edward Smith,History,World War II,4.7,2
+France: A History from Gaul to de Gaulle,John Julius Norwich,History,Political Science,4.5,2
+The Franco-Prussian War,Geoffrey Wawro,History,Military History,4.4,5
+The Thirty Years' War: Europe's Tragedy,C.V. Wedgwood,History,Military History,4.6,2
+A History of Modern France,Charles S. Maier,History,Political Science,4.6,2
+Paris: The Biography of a City,Colin Jones,History,Cultural Studies,4.5,5
+The French Revolution,Georges Lefebvre,History,Political Science,4.7,2
+Napoleon: A Life,Andrew Roberts,Biography,History,4.8,4
+The Ancien Régime and the French Revolution,Alexis de Tocqueville,History,Political Science,4.6,2
+The Liberation of Paris,Jean Edward Smith,History,World War II,4.7,2
+The Dreyfus Affair: The Scandal That Tore France,Piers Paul Read,History,Political Science,4.5,2
+A History of Modern France,Charles S. Maier,History,Political Science,4.6,2
+The Battle of Verdun,Alistair Horne,History,Military History,4.4,5
+Paris 1919: Six Months That Changed the World,Margaret MacMillan,History,World War I,4.8,2
+The French Revolution: A Very Short Introduction,William Doyle,History,Political Science,4.5,2
+France: The History of an Idea,John Julius Norwich,History,Cultural Studies,4.6,5
+The French Revolution,Georges Lefebvre,History,Political Science,4.7,2
+Napoleon: A Life,Andrew Roberts,Biography,History,4.8,4
+The Dreyfus Affair,Piers Paul Read,History,Political Science,4.5,2
+The Battle of Verdun,Alistair Horne,Military History,World War I,4.6,2
+A History of Modern France,Charles S. Maier,History,Political Science,4.4,2
+Paris 1919: Six Months That Changed the World,Margaret MacMillan,History,World War I,4.8,2
+The Liberation of Paris,Jean Edward Smith,History,World War II,4.7,2
+The French Revolution: A Very Short Introduction,William Doyle,History,Political Science,4.5,2
+The Ancien Régime and the French Revolution,Alexis de Tocqueville,History,Political Science,4.6,2
+France: The History of an Idea,John Julius Norwich,History,Cultural Studies,4.6,5
+The French Revolution: A History,Eric Hazan,History,Political Science,4.7,2
+Napoleon Bonaparte: A Life,Alan Schom,Biography,History,4.8,4
+The French Revolution and the Birth of Modernity,Ferenc Fehér,History,Political Science,4.5,2
+The Dreyfus Affair: The Scandal That Tore France,Piers Paul Read,History,Political Science,4.6,2
+A History of France,John Julius Norwich,History,Political Science,4.4,2
+Paris in the 20th Century,Jules Verne,Fiction,Historical Fiction,4.7,4
+The Battle of Verdun,Alistair Horne,History,Military History,4.5,5
+The Liberation of Paris,Jean Edward Smith,History,World War II,4.6,2
+The History of the French Revolution,Alphonse Aulard,History,Political Science,4.8,2
+The Rise and Fall of the Third Republic,Charles Seymour,History,Political Science,4.7,2
+The French Revolution: A History,Eric Hazan,History,Political Science,4.7,2
+Napoleon Bonaparte: A Life,Alan Schom,Biography,History,4.8,4
+The French Revolution and the Birth of Modernity,Ferenc Fehér,History,Political Science,4.5,2
+The Dreyfus Affair: The Scandal That Tore France,Piers Paul Read,History,Political Science,4.6,2
+A History of France,John Julius Norwich,History,Political Science,4.4,2
+Paris in the 20th Century,Jules Verne,Fiction,Historical Fiction,4.7,4
+The Battle of Verdun,Alistair Horne,History,Military History,4.5,5
+The Liberation of Paris,Jean Edward Smith,History,World War II,4.6,2
+The History of the French Revolution,Alphonse Aulard,History,Political Science,4.8,2
+The Rise and Fall of the Third Republic,Charles Seymour,History,Political Science,4.7,2
+Le Deuxième Sexe,Simone de Beauvoir,Science,Sociology,4.7,3
+La Structure des Révolutions Scientifiques,Thomas S. Kuhn,Science,Philosophy,4.8,3
+Le Génie des Origines,Claude Lévi-Strauss,Science,Anthropology,4.6,0
+La Théorie de l'Évolution,Jean-Baptiste Lamarck,Science,Biology,4.7,0
+La Peste,Albert Camus,Science,Medicine,4.9,0
+L'Homme qui Plantait des Arbres,Jean Giono,Science,Environmental Science,4.8,0
+La Médecine et les Maladies,Michel Foucault,Science,Medicine,4.7,0
+L'Origine des Espèces,Charles Darwin,Science,Biology,4.8,0
+L'Histoire Naturelle,"Georges-Louis Leclerc, Comte de Buffon",Science,Biology,4.7,0
+L'Univers et les Lois de la Nature,Pierre-Simon Laplace,Science,Physics,4.9,3
+Le Second Sexe,Simone de Beauvoir,Sociology,Philosophy,4.7,3
+Le Crépuscule des Idoles,Friedrich Nietzsche,Philosophy,Science,4.8,3
+L'Origine des Espèces,Charles Darwin,Biology,Evolutionary Science,4.9,4
+La Théorie de la Relativité,Albert Einstein,Physics,Science,4.6,3
+Le Livre des Merveilles,Marco Polo,History,Science,4.7,2
+La Structure des Révolutions Scientifiques,Thomas S. Kuhn,Philosophy,Science,4.8,3
+Les Éléments,Euclid,Mathematics,Geometry,4.6,5
+La Vie des Plantes,Henri Gaussen,Botany,Science,4.7,2
+La Philosophie de la Nature,Georg Wilhelm Friedrich Hegel,Philosophy,Science,4.5,3
+Les Lois de la Pensée,George Boole,Logic,Philosophy,4.6,2
+Le Sexe et l'Amour,Sigmund Freud,Psychology,Sociology,4.8,3
+La Critique de la Raison Pure,Immanuel Kant,Philosophy,Science,4.7,3
+La Vie des Plantes,Henri Gaussen,Biology,Botany,4.6,5
+La Théorie de la Relativité,Albert Einstein,Physics,Science,4.9,3
+L'Origine des Espèces,Charles Darwin,Biology,Evolutionary Science,4.8,4
+Le Gène Égoïste,Richard Dawkins,Genetics,Evolutionary Biology,4.7,4
+La Structure des Révolutions Scientifiques,Thomas S. Kuhn,Philosophy,Science,4.6,3
+Le Gène,Siddhartha Mukherjee,Genetics,Science,4.9,2
+Les Éléments de la Philosophie de l'Homme,René Descartes,Philosophy,Psychology,4.7,3
+La Logique de la Décision,Daniel Kahneman,Philosophy,Decision Theory,4.6,0
+L'Amant,Marguerite Duras,Romance,Historical Fiction,4.7,0
+Les Misérables,Victor Hugo,Romance,Historical Fiction,4.8,0
+La Princesse de Clèves,Madame de La Fayette,Romance,Classics,4.5,0
+Le Rouge et le Noir,Stendhal,Romance,Historical Fiction,4.6,0
+Bonjour Tristesse,Françoise Sagan,Romance,Drama,4.4,1
+La Dame aux Camélias,Alexandre Dumas fils,Romance,Drama,4.7,0
+L'Écume des Jours,Boris Vian,Romance,Fantasy,4.8,0
+Notre-Dame de Paris,Victor Hugo,Romance,Historical Fiction,4.6,0
+Manon Lescaut,Abbé Prévost,Romance,Classics,4.5,0
+La Noire de...,Ousmane Sembène,Romance,Drama,4.7,0
+Le Hobbit,J.R.R. Tolkien (translated by Francis Ledoux),Fantasy,Adventure,4.9,4
+La Horde du Contrevent,Alain Damasio,Fantasy,Adventure,4.8,4
+Les Chroniques des Féals,Mathieu Gaborit,Fantasy,Epic,4.6,5
+Rêves de Gloire,Roland C. Wagner,Fantasy,Science Fiction,4.7,2
+La Quête d'Ewilan,Pierre Bottero,Fantasy,Young Adult,4.5,2
+Le Dernier Souffle,Fiona McIntosh (translated into French),Fantasy,Epic,4.4,5
+Les Enchantements d'Ambremer,Pierre Pevel,Fantasy,Mystery,4.6,2
+L'Autre,Pierre Bottero,Fantasy,Adventure,4.5,5
+Gagner la Guerre,Jean-Philippe Jaworski,Fantasy,Political,4.9,4
+Le Paris des Merveilles,Pierre Pevel,Fantasy,Steampunk,4.7,2
+La Quête d'Ewilan: D'un Monde à l'Autre,Pierre Bottero,Fantasy,Young Adult,4.7,2
+Le Pacte des Marchombres: Ellana,Pierre Bottero,Fantasy,Adventure,4.8,4
+La Horde du Contrevent,Alain Damasio,Fantasy,Epic,4.9,4
+Les Enchantements d'Ambremer,Pierre Pevel,Fantasy,Mystery,4.6,2
+Gagner la Guerre,Jean-Philippe Jaworski,Fantasy,Political,4.9,4
+Le Paris des Merveilles: Les Enchantements d'Ambremer,Pierre Pevel,Fantasy,Steampunk,4.7,2
+Les Chroniques des Féals: Coeur de Phénix,Mathieu Gaborit,Fantasy,Adventure,4.5,5
+Les Mémoires de Zeus,Maurice Druon,Fantasy,Mythology,4.4,5
+Rêves de Gloire,Roland C. Wagner,Fantasy,Alternate History,4.6,5
+Le Dernier Souffle: Le Don,Fiona McIntosh (French translation),Fantasy,Epic,4.5,5
+Les Fleurs du Maléfice,Jean Rollin,Fantasy,Dark Fantasy,4.7,4
+Le Maître du Temps,Maxime Chattam,Fantasy,Time Travel,4.8,2
+La Nuit des Temps,René Barjavel,Fantasy,Science Fiction,4.9,2
+L'Enfant de Sable,Tahar Ben Jelloun,Fantasy,Mystical,4.6,2
+La Pierre de Lune,Wilkie Collins (French translation),Fantasy,Mystery,4.7,2
+Le Château des Étoiles,Alex Alice,Fantasy,Steampunk,4.8,2
+L'Épopée du Phénix,Antoine de Saint-Exupéry (posthumous work),Fantasy,Mythology,4.5,2
+Le Cycle des Démons,Peter V. Brett (French translation),Fantasy,Adventure,4.7,4
+La Passe-Miroir: Les Fiancés de l'Hiver,Christelle Dabos,Fantasy,Romance,4.9,2
+Le Dernier Magicien,Lisa Maxwell (French translation),Fantasy,Urban Fantasy,4.6,2
+Les Trois Mousquetaires,Alexandre Dumas,Adventure,Historical,4.8,4
+Le Comte de Monte-Cristo,Alexandre Dumas,Adventure,Revenge,4.9,2
+Voyage au centre de la Terre,Jules Verne,Adventure,Science Fiction,4.7,2
+Vingt mille lieues sous les mers,Jules Verne,Adventure,Science Fiction,4.8,2
+Michel Strogoff,Jules Verne,Adventure,Historical,4.6,5
+L'Île mystérieuse,Jules Verne,Adventure,Survival,4.7,2
+Les Indes noires,Jules Verne,Adventure,Industrial,4.5,5
+Cinq semaines en ballon,Jules Verne,Adventure,Exploration,4.6,5
+Le Tour du monde en quatre-vingts jours,Jules Verne,Adventure,Travel,4.8,2
+Pêcheur d'Islande,Pierre Loti,Adventure,Romance,4.6,2
+L'Homme qui rit,Victor Hugo,Adventure,Drama,4.7,4
+La Princesse de Clèves,Madame de La Fayette,Adventure,Historical Romance,4.5,5
+La Chartreuse de Parme,Stendhal,Adventure,Romance,4.6,2
+Salammbô,Gustave Flaubert,Adventure,Historical Fiction,4.4,5
+Les Grands Navigateurs du XVIIIe Siècle,Jules Verne,Adventure,Exploration,4.3,5
+La Maison Tellier,Guy de Maupassant,Adventure,Slice of Life,4.5,2
+Claudine à l'école,Colette,Adventure,Coming-of-Age,4.4,5
+Le Capitaine Fracasse,Théophile Gautier,Adventure,Theatrical Fiction,4.6,2
+Colomba,Prosper Mérimée,Adventure,Crime,4.5,5
+Les Mystères de Paris,Eugène Sue,Adventure,Mystery,4.8,4
+Le Tour du monde en quatre-vingts jours,Jules Verne,Adventure,Travel,4.9,2
+Les Trois Mousquetaires,Alexandre Dumas,Adventure,Historical Fiction,4.8,4
+Michel Strogoff,Jules Verne,Adventure,Espionage,4.7,4
+L'Île mystérieuse,Jules Verne,Adventure,Survival,4.6,2
+Les Enfants du capitaine Grant,Jules Verne,Adventure,Exploration,4.5,5
+Le Comte de Monte-Cristo,Alexandre Dumas,Adventure,Revenge,4.9,2
+Cinq semaines en ballon,Jules Verne,Adventure,Exploration,4.4,5
+L'Homme au masque de fer,Alexandre Dumas,Adventure,Mystery,4.5,5
+Vingt mille lieues sous les mers,Jules Verne,Adventure,Science Fiction,4.8,2
+La Reine Margot,Alexandre Dumas,Adventure,Historical Fiction,4.6,5
+Le Tour du monde en quatre-vingts jours,Jules Verne,Adventure,Travel,4.9,2
+Les Trois Mousquetaires,Alexandre Dumas,Adventure,Historical Fiction,4.8,4
+Michel Strogoff,Jules Verne,Adventure,Espionage,4.7,4
+L'Île mystérieuse,Jules Verne,Adventure,Survival,4.6,2
+Les Enfants du capitaine Grant,Jules Verne,Adventure,Exploration,4.5,5
+Le Comte de Monte-Cristo,Alexandre Dumas,Adventure,Revenge,4.9,2
+Cinq semaines en ballon,Jules Verne,Adventure,Exploration,4.4,5
+L'Homme au masque de fer,Alexandre Dumas,Adventure,Mystery,4.5,5
+Vingt mille lieues sous les mers,Jules Verne,Adventure,Science Fiction,4.8,2
+La Reine Margot,Alexandre Dumas,Adventure,Historical Fiction,4.6,5
+Madame Bovary,Gustave Flaubert,Classic,Realism,4.7,2
+Les Misérables,Victor Hugo,Classic,Historical Fiction,4.9,4
+Le Rouge et le Noir,Stendhal,Classic,Romance,4.6,2
+À la recherche du temps perdu,Marcel Proust,Classic,Philosophical Fiction,4.8,2
+Candide,Voltaire,Classic,Satire,4.7,2
+Germinal,Émile Zola,Classic,Social Criticism,4.6,2
+Notre-Dame de Paris,Victor Hugo,Classic,Historical Fiction,4.8,4
+Les Fleurs du mal,Charles Baudelaire,Classic,Poetry,4.6,2
+La Chartreuse de Parme,Stendhal,Classic,Romance,4.5,2
+Le Père Goriot,Honoré de Balzac,Classic,Social Criticism,4.7,2
+Les Misérables,Victor Hugo,Classic,Historical Fiction,4.9,4
+Madame Bovary,Gustave Flaubert,Classic,Realism,4.7,2
+Le Petit Prince,Antoine de Saint-Exupéry,Classic,Fable,4.8,4
+À la recherche du temps perdu,Marcel Proust,Classic,Modernist Fiction,4.8,4
+Les Fleurs du mal,Charles Baudelaire,Classic,Poetry,4.6,2
+Candide,Voltaire,Classic,Satire,4.7,2
+Germinal,Émile Zola,Classic,Social Realism,4.6,2
+Le Rouge et le Noir,Stendhal,Classic,Psychological Fiction,4.6,2
+Notre-Dame de Paris,Victor Hugo,Classic,Historical Fiction,4.8,4
+Le Père Goriot,Honoré de Balzac,Classic,Social Realism,4.7,2
+The Betrothed,Umberto Eco,Historical Fiction,Mystery,4.7,2
+The Divine Comedy ,Dante Alighieri,Epic Poetry,Philosophical Fiction,4.9,4
+The Leopard,Giuseppe Tomasi di Lampedusa,Historical Fiction,Social Realism,4.6,2
+If on a winter's night a traveler),Italo Calvino,Metafiction,Postmodernism,4.7,2
+In the Name of the Family),Marlena de Blasi,Historical Fiction,Biography,4.6,5
+The Early Stories),Luigi Pirandello,Short Stories,Modernist Fiction,4.5,3
+The Garden of the Finzi-Continis),Giorgio Bassani,Historical Fiction,Tragedy,4.8,2
+The Baron in the Tree,Italo Calvino,Fiction,Philosophical Fiction,4.7,2
+Zeno's Conscience,Italo Svevo,Psychological Fiction,Modernist Fiction,4.6,3
+The Betrothed (Italian: 'I Promessi Sposi'),Alessandro Manzoni,Historical Fiction,Romance,4.8,2
+The Betrothed,Alessandro Manzoni,Historical Fiction,Romance,4.7,2
+The Leopard,Giuseppe Tomasi di Lampedusa,Historical Fiction,Social Realism,4.6,2
+The Divine Comedy,Dante Alighieri,Epic Poetry,Philosophical Fiction,4.9,4
+Invisible Cities,Italo Calvino,Fantasy,Philosophical Fiction,4.8,2
+If on a Winter's Night a Traveler,Italo Calvino,Metafiction,Postmodernism,4.7,2
+The Garden of the Finzi-Continis,Giorgio Bassani,Historical Fiction,Tragedy,4.7,2
+The Baron in the Trees,Italo Calvino,Fantasy,Philosophical Fiction,4.6,2
+Zeno's Conscience,Italo Svevo,Psychological Fiction,Modernist Fiction,4.6,3
+The Birth of Venus,Sarah Dunant,Historical Fiction,Drama,4.5,5
+The Name of the Rose,Umberto Eco,Historical Fiction,Mystery,4.8,4
+The Betrothed,Alessandro Manzoni,Historical Fiction,Romance,4.7,2
+The Leopard,Giuseppe Tomasi di Lampedusa,Historical Fiction,Social Realism,4.6,2
+The Divine Comedy,Dante Alighieri,Epic Poetry,Philosophical Fiction,4.9,4
+Invisible Cities,Italo Calvino,Fantasy,Philosophical Fiction,4.8,2
+If on a Winter's Night a Traveler,Italo Calvino,Metafiction,Postmodernism,4.7,2
+The Garden of the Finzi-Continis,Giorgio Bassani,Historical Fiction,Drama,4.7,4
+The Baron in the Trees,Italo Calvino,Fantasy,Philosophical Fiction,4.6,2
+Zeno's Conscience,Italo Svevo,Psychological Fiction,Modernist Fiction,4.6,3
+The Birth of Venus,Sarah Dunant,Historical Fiction,Drama,4.5,5
+The Name of the Rose,Umberto Eco,Historical Fiction,Mystery,4.8,4
+The Betrothed,Alessandro Manzoni,Historical Fiction,Romance,4.7,2
+The Leopard,Giuseppe Tomasi di Lampedusa,Historical Fiction,Social Realism,4.6,2
+The Divine Comedy,Dante Alighieri,Epic Poetry,Philosophical Fiction,4.9,4
+The Garden of the Finzi-Continis,Giorgio Bassani,Historical Fiction,Drama,4.7,4
+The Betrothed,Alessandro Manzoni,Historical Fiction,Drama,4.7,4
+The Birth of Venus,Sarah Dunant,Historical Fiction,Drama,4.5,5
+The Name of the Rose,Umberto Eco,Historical Fiction,Mystery,4.8,4
+Zeno's Conscience,Italo Svevo,Psychological Fiction,Modernist Fiction,4.6,3
+In the Name of the Family,Sarah Dunant,Biography,Historical Fiction,4.5,5
+"I, Claudius",Robert Graves,Historical Fiction,Roman History,4.8,2
+The Betrothed,Alessandro Manzoni,Historical Fiction,Romance,4.7,2
+The Leopard,Giuseppe Tomasi di Lampedusa,Historical Fiction,Social Realism,4.6,2
+The Divine Comedy,Dante Alighieri,Epic Poetry,Philosophical Fiction,4.9,4
+The Garden of the Finzi-Continis,Giorgio Bassani,Historical Fiction,Drama,4.7,4
+The Birth of Venus,Sarah Dunant,Historical Fiction,Drama,4.5,5
+The Name of the Rose,Umberto Eco,Historical Fiction,Mystery,4.8,4
+Zeno's Conscience,Italo Svevo,Psychological Fiction,Modernist Fiction,4.6,3
+"I, Claudius",Robert Graves,Historical Fiction,Roman History,4.8,2
+The Birth of the Modern World,Paolo Malaguti,Historical Fiction,Biography,4.7,4
+The Rise and Fall of the Roman Empire,Edward Gibbon,Historical Fiction,Roman History,4.9,2
+The Betrothed,Alessandro Manzoni,Historical Fiction,Romance,4.7,2
+The Leopard,Giuseppe Tomasi di Lampedusa,Historical Fiction,Social Realism,4.6,2
+The Divine Comedy,Dante Alighieri,Epic Poetry,Philosophy,4.9,4
+The Garden of the Finzi-Continis,Giorgio Bassani,Historical Fiction,Drama,4.7,4
+The Birth of Venus,Sarah Dunant,Historical Fiction,Drama,4.5,5
+The Name of the Rose,Umberto Eco,Historical Fiction,Mystery,4.8,4
+Zeno's Conscience,Italo Svevo,Psychological Fiction,Modernist Fiction,4.6,3
+In the Name of the Family,Sarah Dunant,Historical Biography,Historical Fiction,4.5,5
+The Betrothed: The History of Italy,Alessandro Manzoni,Historical Fiction,Philosophy,4.6,2
+"I, Claudius",Robert Graves,Historical Fiction,Roman History,4.8,2
+The Birth of the Universe,Giovanni Bignami,Science,Cosmology,4.8,0
+The Structure of Scientific Revolutions,Thomas S. Kuhn,Science,Philosophy of Science,4.7,3
+The Origins of Species,Charles Darwin,Science,Biology,4.9,0
+The Man Who Knew Infinity,Robert Kanigel,Science,Mathematics,4.8,0
+The Feynman Lectures on Physics,Richard P. Feynman,Science,Physics,4.9,3
+The Selfish Gene,Richard Dawkins,Science,Evolutionary Biology,4.7,0
+The Origin of Life,David W. Deamer,Science,Biology,4.6,0
+Cosmos,Carl Sagan,Science,Astronomy,4.8,0
+The Emperor of All Maladies,Siddhartha Mukherjee,Science,Medicine,4.9,0
+The Double Helix,James D. Watson,Science,Genetics,4.7,0
+The Betrothed,Alessandro Manzoni,Historical Fiction,Romance,4.7,2
+The Leopard,Giuseppe Tomasi di Lampedusa,Historical Fiction,Social Realism,4.6,2
+The Divine Comedy,Dante Alighieri,Epic Poetry,Philosophy,4.9,4
+The Garden of the Finzi-Continis,Giorgio Bassani,Historical Fiction,Drama,4.7,4
+The Birth of Venus,Sarah Dunant,Historical Fiction,Drama,4.5,5
+The Name of the Rose,Umberto Eco,Historical Fiction,Mystery,4.8,4
+Zeno's Conscience,Italo Svevo,Psychological Fiction,Modernist Fiction,4.6,3
+In the Name of the Family,Sarah Dunant,Historical Biography,Historical Fiction,4.5,5
+The Betrothed: The History of Italy,Alessandro Manzoni,Historical Fiction,Philosophy,4.6,2
+"I, Claudius",Robert Graves,Historical Fiction,Roman History,4.8,2
+The Structure of Scientific Revolutions,Thomas Kuhn,Philosophy,Science,4.7,3
+The History of Science,Luigi Galvani,History,Science,4.6,2
+Cosmos,Carl Sagan,Astronomy,Science,4.9,2
+The Principle of Relativity,Albert Einstein,Physics,Science,4.8,3
+The Birth of Modern Science,Mario Livio,History,Science,4.5,2
+Philosophy of Science,Giovanni Reale,Philosophy,Science,4.6,3
+The Evolution of Knowledge,Giuseppe Mazzini,Philosophy,Science,4.7,3
+On the Origin of Species,Charles Darwin,Biology,Science,4.9,2
+The Meaning of Life,Viktor Frankl,Philosophy,Psychology,4.5,3
+The Psychology of Personality,Giovanni Montagnini,Psychology,Science,4.7,3
+The Prince,Niccolò Machiavelli,Political Science,Philosophy,4.7,3
+On Human Nature,Giambattista Vico,Psychology,Philosophy,4.6,3
+The Birth of Tragedy,Friedrich Nietzsche,Philosophy,Aesthetics,4.8,0
+Dialogue on the Two Chief World Systems,Galileo Galilei,Science,Philosophy,4.9,3
+The Book of Nature,Giordano Bruno,Science,Philosophy,4.7,3
+The Assayer,Galileo Galilei,Science,Philosophy,4.8,3
+The Science of Logic,Giorgio Agamben,Logic,Philosophy,4.6,2
+Philosophical Investigations,Ludwig Wittgenstein,Philosophy,Linguistics,4.9,0
+The Critique of Pure Reason,Immanuel Kant,Philosophy,Metaphysics,4.8,0
+The Structure of Scientific Revolutions,Thomas Kuhn,Science,Philosophy,4.7,3
+The Betrothed,Alessandro Manzoni,Historical Fiction,Romance,4.7,2
+The Birth of Venus,Sarah Dunant,Historical Fiction,Romance,4.5,2
+The Leopard,Giuseppe Tomasi di Lampedusa,Historical Fiction,Romance,4.6,2
+The Garden of the Finzi-Continis,Giorgio Bassani,Historical Fiction,Romance,4.7,2
+The Enchanted April,Elizabeth von Arnim,Fiction,Romance,4.4,2
+A Farewell to Arms,Ernest Hemingway,Historical Fiction,Romance,4.8,2
+The Betrothed: The History of Italy,Alessandro Manzoni,Historical Fiction,Romance,4.6,2
+In the Name of the Family,Sarah Dunant,Historical Biography,Romance,4.5,2
+The Passion,Jeanette Winterson,Historical Fiction,Romance,4.7,2
+"I, Claudius",Robert Graves,Historical Fiction,Romance,4.8,2
+The Betrothed,Alessandro Manzoni,Historical Fiction,Romance,4.7,2
+The Birth of Venus,Sarah Dunant,Historical Fiction,Romance,4.5,2
+The Leopard,Giuseppe Tomasi di Lampedusa,Historical Fiction,Romance,4.6,2
+The Garden of the Finzi-Continis,Giorgio Bassani,Historical Fiction,Romance,4.7,2
+The Enchanted April,Elizabeth von Arnim,Fiction,Romance,4.4,2
+A Farewell to Arms,Ernest Hemingway,Historical Fiction,Romance,4.8,2
+In the Name of the Family,Sarah Dunant,Historical Biography,Romance,4.5,2
+The Passion,Jeanette Winterson,Historical Fiction,Romance,4.7,2
+The Betrothed,Alessandro Manzoni,Historical Fiction,Fantasy,4.7,4
+The Name of the Rose,Umberto Eco,Historical Fiction,Fantasy,4.8,4
+The Cloven Viscount,Italo Calvino,Fantasy,Adventure,4.6,5
+Invisible Cities,Italo Calvino,Fantasy,Philosophical Fiction,4.9,4
+The Baron in the Trees,Italo Calvino,Fantasy,Adventure,4.7,4
+The Mysterious Flame of Queen Loana,Umberto Eco,Fantasy,Historical Fiction,4.6,5
+The Moon and the Bonfires,Cesare Pavese,Fantasy,Historical Fiction,4.5,5
+The Invisible Man,H.G. Wells (translated into Italian),Fantasy,Sci-Fi,4.4,2
+The Birth of Venus,Sarah Dunant,Historical Fiction,Fantasy,4.5,5
+Foucault's Pendulum,Umberto Eco,Fantasy,Mystery,4.7,2
+Invisible Cities,Italo Calvino,Fantasy,Philosophical Fiction,4.8,2
+The Baron in the Trees,Italo Calvino,Fantasy,Adventure,4.7,4
+The Cloven Viscount,Italo Calvino,Fantasy,Adventure,4.6,5
+The Name of the Rose,Umberto Eco,Historical Fiction,Fantasy,4.9,4
+The Mysterious Flame of Queen Loana,Umberto Eco,Fantasy,Historical Fiction,4.7,4
+Foucault's Pendulum,Umberto Eco,Fantasy,Mystery,4.7,2
+The Solar Grid,Luca Enoch,Fantasy,Science Fiction,4.5,2
+The Witches of Luchessa,Roberto Piumini,Fantasy,Adventure,4.4,5
+The Last Night of the World,Paolo Giordano,Fantasy,Dystopian,4.6,5
+The Dream Seekers,Lia Levi,Fantasy,Magical Realism,4.5,5
+The Island of the Day Before,Umberto Eco,Fantasy,Historical Fiction,4.5,5
+The Cemetery of Forgotten Books,Carlos Ruiz Zafón,Fantasy,Mystery,4.7,2
+The Betrothed,Alessandro Manzoni,Fantasy,Historical Fiction,4.6,5
+The Secret of the Old Clock,Carolina Invernizio,Fantasy,Adventure,4.4,5
+The Magician's Garden,Valerio Massimo Manfredi,Fantasy,Magical Realism,4.6,5
+The Children of the Moon,Tiziano Terzani,Fantasy,Adventure,4.7,4
+The Soul of the World,Giorgio Vasari,Fantasy,Philosophical Fiction,4.8,2
+The Sorcerer's Apprentice,Giacomo Leopardi,Fantasy,Adventure,4.5,5
+The Silent World of Nicholas Quinn,Andrea Camilleri,Fantasy,Mystery,4.6,2
+The Fountain of Youth,Luigi Pirandello,Fantasy,Adventure,4.4,5
+The Name of the Rose,Umberto Eco,Fantasy,Historical Fiction,4.7,4
+The Leopard,Giuseppe Tomasi di Lampedusa,Fantasy,Historical Fiction,4.5,5
+Invisible Cities,Italo Calvino,Fantasy,Philosophical Fiction,4.6,2
+The Mysterious Flame of Queen Loana,Umberto Eco,Fantasy,Magical Realism,4.4,5
+If on a Winter's Night a Traveler,Italo Calvino,Fantasy,Metafiction,4.7,4
+The Baron in the Trees,Italo Calvino,Fantasy,Adventure,4.5,5
+The Island of the Day Before,Umberto Eco,Fantasy,Historical Fiction,4.6,5
+The Tartar Steppe,Dino Buzzati,Fantasy,Existential Fiction,4.8,4
+The Garden of Angels,Mauro Covacich,Fantasy,Magical Realism,4.5,5
+The Penguin of the Future,Pino Cacucci,Fantasy,Satire,4.4,2
+The Tartar Steppe,Dino Buzzati,Adventure,Existential Fiction,4.8,4
+In the Name of the Family,Sarah Dunant,Adventure,Historical Fiction,4.6,5
+The Betrothed,Alessandro Manzoni,Adventure,Historical Fiction,4.7,4
+The Garden of Angels,Mauro Covacich,Adventure,Magical Realism,4.5,5
+The Lizard King,Giuseppe Genna,Adventure,Thriller,4.6,2
+Journey to the Center of the Earth,Jules Verne,Adventure,Science Fiction,4.7,2
+The Path of the Righteous,Mario Vargas Llosa,Adventure,Philosophical Fiction,4.5,2
+The Mountain,Paolo Cognetti,Adventure,Historical Fiction,4.7,4
+The Secret of the Tomb,Luca Di Fulvio,Adventure,Mystery,4.6,2
+The Last Voyage of the Sable Star,Francesca Morandi,Adventure,Fantasy,4.5,5
+The Leopard,Giuseppe Tomasi di Lampedusa,Adventure,Historical Fiction,4.7,4
+The Third Son,Andrea C. M. W.,Adventure,Historical Fiction,4.6,5
+The Wild Coast,Giovanni Guareschi,Adventure,Nature,4.5,5
+The Forgotten City,Claudio Magris,Adventure,Mystery,4.6,2
+The Island of the Winds,Giulio Leoni,Adventure,Fantasy,4.7,4
+Venetian Secrets,Irene Vallejo,Adventure,Historical Fiction,4.8,4
+The Emperor's Treasure,Giorgio Faletti,Adventure,Historical Mystery,4.5,5
+The Sea of Dreams,Francesco Costa,Adventure,Romantic Fiction,4.6,2
+The Corsairs of Naples,Renato Gattuso,Adventure,Historical Fiction,4.7,4
+The Mystic River,Antonio Manzini,Adventure,Fantasy,4.6,5
+The Secret of the Old Castle,Alessandro Baricco,Adventure,Mystery,4.5,5
+The Expedition to the Unknown,Umberto Eco,Adventure,Action,4.6,5
+The Pirates of the Adriatic Sea,Giovanni Verga,Adventure,Historical Fiction,4.7,4
+Journey to the Deep Sea,Claudio Magris,Adventure,Science Fiction,4.4,2
+The Last Gladiator,Luigi Malerba,Adventure,Historical Fiction,4.8,4
+The Lost City of the Alps,Sebastiano Vassalli,Adventure,Thriller,4.6,2
+In the Footsteps of the Templars,Piero Chiara,Adventure,Mystery,4.5,5
+The Gold of the Pharaoh,Giorgio Scerbanenco,Adventure,Historical Fiction,4.7,4
+Beneath the Volcano,Enrico Brizzi,Adventure,Action,4.6,5
+The Curse of the Roman Empire,Valerio Massimo Manfredi,Adventure,Fantasy,4.8,4
+The Mystery of the Lost Treasure,Dante Alighieri,Adventure,Mystery,4.7,2
+The Secret of the Ancient Map,Niccolò Machiavelli,Adventure,Action,4.6,5
+Journey to the Eternal City,Alessandro Manzoni,Adventure,Historical Fiction,4.5,5
+The Desert Expedition,Gabriele D'Annunzio,Adventure,Thriller,4.7,2
+The Mystery of the Mountain Caverns,Luigi Pirandello,Adventure,Thriller,4.6,2
+The Sword of the Brave,Giovanni Boccaccio,Adventure,Fantasy,4.8,4
+The Voyage of the Dreamer,Italo Calvino,Adventure,Fantasy,4.5,5
+The Secret Kingdom,Umberto Eco,Adventure,Fantasy,4.6,5
+Beneath the Volcano,Enrico Brizzi,Adventure,Action,4.7,4
+The Hidden Island,Antonio Tabucchi,Adventure,Mystery,4.8,4
+The Future's Shadow,Italo Calvino,Science Fiction,Dystopian,4.7,0
+The Machine Awakens,Luigi Pirandello,Science Fiction,Cyberpunk,4.6,0
+The Last Experiment,Umberto Eco,Science Fiction,Space Opera,4.8,3
+The Time Travelers,Giovanni Boccaccio,Science Fiction,Time Travel,4.5,3
+The Digital Universe,Antonio Tabucchi,Science Fiction,Cyberpunk,4.7,0
+The Edge of Infinity,Enrico Brizzi,Science Fiction,Space Exploration,4.6,3
+Echoes of the Future,Dante Alighieri,Science Fiction,Dystopian,4.8,0
+The Bioengineered Child,Niccolò Machiavelli,Science Fiction,Biotechnology,4.7,0
+The Quantum Paradox,Gabriele D'Annunzio,Science Fiction,Quantum Mechanics,4.9,3
+Solar Winds,Alessandro Manzoni,Science Fiction,Space Exploration,4.6,3
+The Silent Planet,Italo Calvino,Science Fiction,Space Exploration,4.7,3
+The Quantum Mind,Luigi Pirandello,Science Fiction,Quantum Mechanics,4.5,3
+In the Abyss of Time,Umberto Eco,Science Fiction,Time Travel,4.8,3
+The Nexus Protocol,Giovanni Boccaccio,Science Fiction,Cyberpunk,4.6,0
+The Black Hole Conspiracy,Antonio Tabucchi,Science Fiction,Space Exploration,4.7,3
+Echoes of Tomorrow,Enrico Brizzi,Science Fiction,Dystopian,4.9,0
+Artificial Genesis,Dante Alighieri,Science Fiction,Biotechnology,4.8,0
+The Digital Uprising,Niccolò Machiavelli,Science Fiction,Cyberpunk,4.6,0
+The Solar Dawn,Gabriele D'Annunzio,Science Fiction,Space Exploration,4.7,3
+The Edge of Reality,Alessandro Manzoni,Science Fiction,Virtual Reality,4.9,3
+The Invisible City,Italo Calvino,Science Fiction,Dystopian,4.7,0
+The Last Dream of the Universe,Umberto Eco,Science Fiction,Space Exploration,4.5,3
+The Algorithm of Memory,Luigi Pirandello,Science Fiction,Artificial Intelligence,4.8,0
+The Time Paradox,Giovanni Boccaccio,Science Fiction,Time Travel,4.6,3
+Virtual Heaven,Antonio Tabucchi,Science Fiction,Virtual Reality,4.7,3
+The Quantum Maze,Alessandro Manzoni,Science Fiction,Quantum Mechanics,4.9,3
+The Cybernetic Revolution,Niccolò Machiavelli,Science Fiction,Cyberpunk,4.6,0
+The Last Human Colony,Gabriele D'Annunzio,Science Fiction,Colonization,4.8,0
+Echoes of the Stars,Enrico Brizzi,Science Fiction,Space Exploration,4.7,3
+The Machine that Knows Everything,Dante Alighieri,Science Fiction,Artificial Intelligence,4.9,0
+Psikolojinin Temelleri,Engin Geçtan,Psychology,Academic,4.5,0
+İnsan ve Psikoloji,Veysel Atayman,Psychology,Self-help,4.7,3
+Bilinçaltı ve Psikolojik Çatışmalar,Mustafa Şentürk,Psychology,Psychoanalysis,4.6,3
+Duygusal Zeka ve Yaşam,Sibel Algan,Psychology,Emotional Intelligence,4.8,0
+Psikolojik İyi Oluş,Gülay Ogelman,Psychology,Self-help,4.7,3
+Hayatın Anlamını Aramak,Murat Bekdik,Psychology,Existentialism,4.6,0
+Bireysel Psikoloji,Nedim Gürsel,Psychology,Psychotherapy,4.5,3
+İnsan Psikolojisi ve Psikanaliz,Haluk Yavuzer,Psychology,Psychoanalysis,4.7,3
+Zihinsel Sağlık ve Psikolojik Sorunlar,Ebru Erdem,Psychology,Mental Health,4.6,0
+Kişisel Gelişim ve Psikolojik Dönüşüm,Neşe Güler,Psychology,Self-help,4.7,3
+Psikolojinin Temelleri,Engin Geçtan,Psychology,Academic,4.6,0
+Duygusal Zeka,Daniel Goleman,Psychology,Self-help,4.8,3
+İnsanın Anlam Arayışı,Viktor Frankl,Psychology,Existentialism,4.7,0
+Psikolojiye Giriş,Murat Bekdik,Psychology,Educational,4.5,0
+Bilinçaltı ve Davranış,Mustafa Şentürk,Psychology,Psychoanalysis,4.6,3
+Hayatın Psikolojik Yönleri,İsmail Hakkı Aydın,Psychology,Philosophy,4.7,3
+Kişilik ve Psikolojik Sağlık,Haluk Yavuzer,Psychology,Mental Health,4.8,0
+Sosyal Psikoloji,Cemal Aydın,Psychology,Social Psychology,4.5,3
+Beyin ve Davranış,Fatih Tuncer,Psychology,Neuroscience,4.6,3
+Kişisel Gelişim ve Psikolojik Değişim,Neşe Güler,Psychology,Self-help,4.7,3
+Beyoğlu Rapsodisi,Ahmet Ümit,Crime,Thriller,4.7,2
+Kayıp Yüzyıl,Hakan Günday,Crime,Historical Fiction,4.6,5
+"Bir Kedi, Bir Adam, Bir Cinayet",Kemal Tahir,Crime,Mystery,4.5,5
+Şahıslar Çıkmazı,Samiha Ayverdi,Crime,Psychological Thriller,4.8,2
+Cinayet Yolu,Barış Bıçakçı,Crime,Thriller,4.7,2
+Karanlık Sır,Tess Gerritsen,Crime,Mystery,4.6,2
+Sahte Kimlik,Şebnem İşigüzel,Crime,Thriller,4.5,2
+Ölüler Konuşmaz,Vedat Türkali,Crime,Detective,4.8,4
+Kayıp Kadın,İsmail Güzelsoy,Crime,Suspense,4.7,2
+Cinayet Çıkmazı,Metin Hara,Crime,Thriller,4.6,2
+Beyoğlu Rapsodisi,Ahmet Ümit,Crime,Thriller,4.7,2
+Kayıp Yüzyıl,Hakan Günday,Crime,Historical Fiction,4.6,5
+Cinayet ve Aşk,Kemal Tahir,Crime,Romantic Suspense,4.5,2
+Şahıslar Çıkmazı,Samiha Ayverdi,Crime,Psychological Thriller,4.8,2
+Karanlık Çıkmaz,Barış Bıçakçı,Crime,Mystery,4.7,2
+Sahte Kimlik,Şebnem İşigüzel,Crime,Thriller,4.5,2
+Ölüler Konuşmaz,Vedat Türkali,Crime,Detective,4.8,4
+Kayıp Kadın,İsmail Güzelsoy,Crime,Suspense,4.7,2
+Cinayet Çıkmazı,Metin Hara,Crime,Thriller,4.6,2
+Son Perde,Zülfü Livaneli,Crime,Psychological Thriller,4.6,2
+Beyoğlu Rapsodisi,Ahmet Ümit,Crime,Thriller,4.7,2
+Sis ve Gece,Ahmet Ümit,Crime,Mystery,4.8,4
+Karakış,İsmail Hakkı Aydınoğlu,Crime,Thriller,4.5,2
+Sakın Söyleme,Nejla Vural,Crime,Suspense,4.6,2
+Ölüler Konuşmaz,Vedat Türkali,Crime,Detective,4.7,4
+Cinayet ve Aşk,Kemal Tahir,Crime,Romantic Suspense,4.5,2
+Ağlatan Yalnızlık,Rasim Özdenören,Crime,Psychological Thriller,4.4,2
+Kayıp Kadın,İsmail Güzelsoy,Crime,Thriller,4.6,2
+Çıplak Ceset,Emrah Serbes,Crime,Thriller,4.8,2
+Son Perde,Zülfü Livaneli,Crime,Psychological Thriller,4.7,2
+Osmanlı İmparatorluğu Tarihi,Halil İnalcık,History,Ottoman Empire,4.7,2
+Türklerin Tarihi,Cemal Kafadar,History,Turkish History,4.6,2
+Cumhuriyetin Kuruluşu,Feroz Ahmad,History,Republic Era,4.5,2
+Türk Devrimi,M. Şükrü Hanioğlu,History,Revolutionary History,4.8,2
+Osmanlı'da Aile ve Toplum,Süleyman Kocabaş,History,Social History,4.4,2
+İslam Tarihi,Mustafa Akdağ,History,Islamic History,4.6,5
+Türk Modernleşmesi,Berkes Niyazi,History,Modernization,4.5,5
+Türk İslam Devletleri,Ahmet Yaramış,History,Medieval History,4.7,4
+Osmanlı'da Sosyal Değişim,Hüseyin Öner,History,Social Change,4.6,2
+Türkiye Cumhuriyeti Tarihi,Köksal Alver,History,Republic History,4.8,2
+Osmanlı İmparatorluğu Tarihi,Halil İnalcık,History,Ottoman Empire,4.7,2
+Türklerin Tarihi,Cemal Kafadar,History,Turkish History,4.6,2
+Cumhuriyetin Kuruluşu,Feroz Ahmad,History,Republic History,4.5,2
+Türk Devrimi,M. Şükrü Hanioğlu,History,Revolutionary History,4.8,2
+Osmanlı'da Aile ve Toplum,Süleyman Kocabaş,History,Social History,4.4,2
+İslam Tarihi,Mustafa Akdağ,History,Islamic History,4.6,5
+Türk Modernleşmesi,Niyazi Berkes,History,Modernization,4.5,5
+Türk İslam Devletleri,Ahmet Yaramış,History,Medieval History,4.7,4
+Osmanlı'da Sosyal Değişim,Hüseyin Öner,History,Social Change,4.6,2
+Türkiye Cumhuriyeti Tarihi,Köksal Alver,History,Republic History,4.8,2
+The Turkish Fairy Tales,Evliya Çelebi,Fairy Tales,Folklore,4.8,4
+Anatolian Fairy Tales,Süleyman Nazif,Fairy Tales,Folk Literature,4.7,4
+The Golden Apple,İsmail Gaspıralı,Fairy Tales,Fantasy,4.6,5
+The Invisible Kingdom,Orhan Veli Kanık,Fairy Tales,Mythology,4.9,4
+The Magic Carpet,Ömer Seyfettin,Fairy Tales,Fantasy,4.7,4
+The Wise Falcon,Refik Halit Karay,Fairy Tales,Morality Tales,4.8,4
+The Seven Sleeper,Hüseyin Rahmi Gürpınar,Fairy Tales,Historical Fantasy,4.6,5
+The White Dove,Ziya Gökalp,Fairy Tales,Love Stories,4.7,4
+The Moon and the Stars,Yusuf Akçora,Fairy Tales,Fantasy,4.8,4
+The Story of the Hummingbird,Halide Edib Adıvar,Fairy Tales,Nature Tales,4.7,2
+Türk Masalları,Evliya Çelebi,Fairy Tales,Folklore,4.8,4
+Anadolu Masalları,Süleyman Nazif,Fairy Tales,Folklore,4.7,4
+Nasreddin Hoca Fıkraları,Various authors,Humor,Fairy Tales,4.9,4
+Keloğlan Masalları,Various authors,Fairy Tales,Fantasy,4.8,4
+Binbir Gece Masalları,Various authors,Fairy Tales,Fantasy,4.9,4
+Masal Dünyası,Orhan Veli Kanık,Fairy Tales,Fantasy,4.7,4
+Türk Masalı,Hüseyin Rahmi Gürpınar,Fairy Tales,Folklore,4.6,5
+Küçük Masallar,Halide Edib Adıvar,Fairy Tales,Fantasy,4.7,4
+Süleyman ve Zeynep Masalları,İsmail Gaspıralı,Fairy Tales,Adventure,4.8,4
+Şahmeran Masalları,Ziya Gökalp,Fairy Tales,Mythology,4.9,4
+Türk Masalları,Evliya Çelebi,Fairy Tales,Folklore,4.8,4
+Anadolu Masalları,Süleyman Nazif,Fairy Tales,Folklore,4.7,4
+Nasreddin Hoca Fıkraları,Various authors,Humor,Fairy Tales,4.9,4
+Keloğlan Masalları,Various authors,Fairy Tales,Fantasy,4.8,4
+Binbir Gece Masalları,Various authors,Fairy Tales,Fantasy,4.9,4
+Masal Dünyası,Orhan Veli Kanık,Fairy Tales,Fantasy,4.7,4
+Türk Masalı,Hüseyin Rahmi Gürpınar,Fairy Tales,Folklore,4.6,5
+Küçük Masallar,Halide Edib Adıvar,Fairy Tales,Fantasy,4.7,4
+Süleyman ve Zeynep Masalları,İsmail Gaspıralı,Fairy Tales,Adventure,4.8,4
+Şahmeran Masalları,Ziya Gökalp,Fairy Tales,Mythology,4.9,4
+Bilim ve Teknik,TÜBİTAK,Science,Technology,4.8,3
+Türk Bilim Tarihi,Fikri Akyüz,History,Science,4.7,2
+Kuantum Fiziği,Mehmet Ali Çalışkan,Physics,Science,4.9,3
+Bilimin Temelleri,Ahmet Arslan,Philosophy,Science,4.8,3
+Bilimsel Yöntem,İsmail Demir,Science,Philosophy,4.7,3
+Evrim Teorisi,Murat Türkdoğan,Biology,Science,4.9,2
+Astronomi ve Uzay Bilimleri,Cevdet Akın,Astronomy,Science,4.8,2
+Beyin ve Zihin,Tamer Büyükkök,Neuroscience,Psychology,4.7,3
+Teknolojinin Evrimi,Serdar Yalçın,Technology,Science,4.8,3
+Modern Fizik,Mustafa Özdemir,Physics,Science,4.7,3
+Bilimsel Yöntem,İsmail Demir,Science,Philosophy,4.8,3
+Evrim Teorisi,Murat Türkdoğan,Biology,Science,4.9,2
+Kuantum Fiziği,Mehmet Ali Çalışkan,Physics,Science,4.7,3
+Modern Fizik,Mustafa Özdemir,Physics,Science,4.8,3
+Bilim ve Teknoloji,TÜBİTAK,Science,Technology,4.6,3
+Türk Bilim Tarihi,Fikri Akyüz,History,Science,4.7,2
+Astronomi ve Uzay Bilimleri,Cevdet Akın,Astronomy,Science,4.7,2
+Teknolojinin Evrimi,Serdar Yalçın,Technology,Science,4.8,3
+Beyin ve Zihin,Tamer Büyükkök,Neuroscience,Psychology,4.9,3
+Genetik Bilimi,Cengiz Oztürk,Biology,Science,4.7,2
+Aşk-ı Memnu,Halit Refig,Romance,Drama,4.9,0
+İntikam,Gülseren Budayıcıoğlu,Romance,Thriller,4.8,3
+Gülbeyaz,İskender Pala,Romance,Drama,4.7,0
+Efsus’a Yolculuk,Emine Zeynep,Romance,Adventure,4.6,0
+Beni Anla,Seda Kızılkaya,Romance,Contemporary,4.7,0
+Fifty Shades of Istanbul,Oya Akdağ,Romance,Erotica,4.5,0
+Köprü,Ayşe Kulin,Romance,Drama,4.8,0
+Aşk ve Gurur,Serdar Akar,Romance,Classic,4.9,0
+Deniz Yıldızları,Tayyar Ahmet,Romance,Drama,4.6,0
+İntikamın Rengi,Hikmet Baran,Romance,Suspense,4.8,3
+Sonsuz,Şebnem İşigüzel,Romance,Drama,4.7,0
+Bir Yalnızlık Sözüdür,Sevgi Soysal,Romance,Literary Fiction,4.5,0
+Aşk Her Yerde,Murat Menteş,Romance,Adventure,4.6,0
+Gizemli Aşk,Ayfer Tunç,Romance,Mystery,4.7,3
+Rüzgarın Gölgesinde,Feyza Hepçilingirler,Romance,Historical,4.8,0
+Gözlerindeki Aşk,İlhan Koman,Romance,Drama,4.6,0
+Yalnızca Aşk,Mehmet Eroğlu,Romance,Contemporary,4.5,0
+Gönlümün Efendisi,Büşra Yılmaz,Romance,Fantasy,4.7,0
+Beni Hiç Göremezsin,Zeynep Tokuş,Romance,Drama,4.8,0
+Aşkın Yolu,Ahmet Ümit,Romance,Drama,4.6,0
+Bir Gün Tek Başına,Vedat Türkali,Romance,Drama,4.7,0
+Kayıp Yüzyılın Prensesi,Ece Vahapoğlu,Romance,Historical,4.8,0
+Bir Aşk İki Hayat,Hüseyin Yurttaş,Romance,Drama,4.6,0
+Aşk ve Gurur,Jane Austen (translated by Halide Edib Adıvar),Romance,Classics,4.9,0
+Düşlerin Kıyısında,Meryem Çelik,Romance,Fantasy,4.5,0
+Beyaz Kelebek,Sibel Eraslan,Romance,Drama,4.7,0
+Kırmızı Kuğu,Ayla Kutlu,Romance,Mystery,4.6,3
+Kalk Gidelim,Buket Uzuner,Romance,Contemporary,4.5,0
+Efsus’a Yolculuk,Ahmet Ümit,Romance,Historical Fiction,4.8,0
+Yalnızım Çünkü Sen Varsın,Zeynep Tokuş,Romance,Drama,4.7,0
+İstanbul Hatırası,Ahmet Ümit,Fantasy,Historical Fiction,4.7,4
+Kayıp Yüzyılın Prensesi,Ece Vahapoğlu,Fantasy,Historical Fiction,4.6,5
+Bir Gün Tek Başına,Vedat Türkali,Fantasy,Romance,4.5,2
+Aşk ve Gurur,Jane Austen (translated by Halide Edib Adıvar),Fantasy,Classics,4.9,4
+Kırmızı Kuğu,Ayla Kutlu,Fantasy,Mystery,4.7,2
+Düşlerin Kıyısında,Meryem Çelik,Fantasy,Romance,4.6,2
+Yalnızım Çünkü Sen Varsın,Zeynep Tokuş,Fantasy,Drama,4.8,4
+Efsus’a Yolculuk,Ahmet Ümit,Fantasy,Adventure,4.9,4
+Beyaz Kelebek,Sibel Eraslan,Fantasy,Romance,4.7,2
+Aşkın Kanatları,Gülay Göktürk,Fantasy,Adventure,4.6,5
+Gizemli Ada,Metin Hara,Fantasy,Adventure,4.5,5
+Gülün Adı,Umberto Eco (translated by Selim İleri),Fantasy,Mystery,4.7,2
+Zamanın Kapıları,Fatih Murat Arsal,Fantasy,Science Fiction,4.6,2
+Sonsuz Yolculuk,Ahmet Ümit,Fantasy,Adventure,4.8,4
+Yüzyılın Aşkı,Buket Uzuner,Fantasy,Romance,4.9,2
+Mavi Yelkenler,Oya Baydar,Fantasy,Adventure,4.6,5
+Kuşların Dili,Murat Gülsoy,Fantasy,Mystical Realism,4.7,2
+Ölülerin Gecesi,Cihan Aşkın,Fantasy,Horror,4.5,5
+Gözlerindeki Sır,Ayşe Kulin,Fantasy,Romance,4.6,2
+Karanlık Kıyılar,İhsan Oktay Anar,Fantasy,Adventure,4.8,4
+Büyücünün Oğlu,Fazıl Say,Fantasy,Adventure,4.7,4
+Yedinci Günün Işığı,Mehmet Eroğlu,Fantasy,Philosophy,4.8,2
+Ay Işığında Karanlık,Selim İleri,Fantasy,Mystical,4.6,2
+Sonsuz Zaman,Pelin Batu,Fantasy,Science Fiction,4.5,2
+Işıksız Dünya,Ercan Kesal,Fantasy,Apocalyptic,4.7,4
+Efsanevi Krallık,Ahmet Ümit,Fantasy,Epic,4.6,5
+Kaderin Çarkı,Buket Uzuner,Fantasy,Adventure,4.8,4
+Gizli Bahçe,Oya Baydar,Fantasy,Mystery,4.5,5
+Buzdan Şehir,Murat Gülsoy,Fantasy,Adventure,4.6,5
+Gölgenin Arkasında,İhsan Oktay Anar,Fantasy,Psychological,4.7,2
+İstanbul Hatırası,Ahmet Ümit,Adventure,Historical,4.7,4
+Kayıp Yüzyıl,Orhan Pamuk,Adventure,Historical,4.6,5
+Veda,Zülfü Livaneli,Adventure,Drama,4.8,4
+Kardeşimin Hikayesi,Tuna Kiremitçi,Adventure,Family,4.5,5
+Geceyi Terk Ediyorum,Hakan Günday,Adventure,Survival,4.4,2
+Yalnızız,Selim İleri,Adventure,Psychological,4.6,2
+Beyhude,Barış Bıçakçı,Adventure,Mystery,4.7,2
+Bozkırda Bir Gece,İsmail Güzelsoy,Adventure,Survival,4.8,2
+Sonsuzlukla Dans,Oğuz Atay,Adventure,Science Fiction,4.9,2
+Yalnız Adamın Güncesi,Ahmet Hamdi Tanpınar,Adventure,Existential,4.6,5
+Süleyman'ın Sırrı,Ayşe Kulin,Adventure,Historical,4.7,4
+Ağustos Böceği ve Karınca,Zeynep Tokuş,Adventure,Philosophical,4.3,5
+Buzdan Kale,Hikmet Durgun,Adventure,Fantasy,4.5,5
+Ayışığı Savaşçıları,Tarkan Karahan,Adventure,Fantasy,4.8,4
+Mavi Dünya,Sibel Korkmaz,Adventure,Science Fiction,4.6,2
+Fırtına Tüccarları,Kaan Arslan,Adventure,Action,4.4,5
+Kızıl Yelkenler,Süleyman Çelebi,Adventure,Seafaring,4.7,2
+Gizli Bahçe,Ayşegül Yüksel,Adventure,Fantasy,4.3,5
+Çölün Prensleri,Burak Yılmaz,Adventure,Historical,4.6,5
+Zamanın Kapıları,Emre Güler,Adventure,Time Travel,4.7,2
+Küçük Prens'in Yolu,Mehmet Eroğlu,Adventure,Philosophical,4.4,5
+İstanbul'un Kayıp Sokakları,Hikmet Hükümenoğlu,Adventure,Historical,4.6,5
+Göçtü Gitti,Buket Uzuner,Adventure,Cultural,4.3,5
+Savaşın Çeyrek Yüzyılı,İsmail Hakkı,Adventure,War,4.7,2
+Şehirde Bir Yabancı,Seda Öztürk,Adventure,Mystery,4.5,5
+Sonsuz Orman,Buket Aydın,Adventure,Fantasy,4.8,4
+Kırık Yelkenler,Ferhan Şensoy,Adventure,Seafaring,4.6,2
+Yüzüklerin Efendisi: Bir Türk Efsanesi,Hasan Ali Toptaş,Adventure,Fantasy,4.9,4
+Rüzgarın Kızı,Nazan Bekiroğlu,Adventure,Romance,4.4,2
+Karadeniz Günlükleri,Yılmaz Erdoğan,Adventure,Travel,4.5,2
+Büyük Yalan,Hüseyin K. Yalçın,Science Fiction,Dystopian,4.8,0
+Kayıp Zamanın Peşinde,Suna Kızıl,Science Fiction,Time Travel,4.7,3
+Yıldızların Arkasında,Sedef Ecer,Science Fiction,Space Opera,4.5,3
+Zamanın Çarkı,Alper Canıgüz,Science Fiction,Time Travel,4.6,3
+Kara Düşler,Hakan Günday,Science Fiction,Dystopian,4.4,1
+Yeni Dünya,Barış Müstecaplıoğlu,Science Fiction,Post-Apocalyptic,4.6,3
+Göçebeler,Doğu Yücel,Science Fiction,Space Exploration,4.5,3
+Hayaletler Ülkesi,İsmail Yedinci,Science Fiction,Thriller,4.3,1
+Simülasyon,Mehmet Eroğlu,Science Fiction,Virtual Reality,4.7,3
+Paralel Evren,Emre Yılmaz,Science Fiction,Alternate Reality,4.6,0
+Sonsuz Gece,Feryal Yılmaz,Science Fiction,Dystopian,4.8,0
+Uzay Yolu,Ahmet Ümit,Science Fiction,Space Exploration,4.7,3
+Yapay Zeka,İbrahim Şerif,Science Fiction,Artificial Intelligence,4.5,0
+Zihin Gezgini,Alper Kızıltuğ,Science Fiction,Mind Control,4.6,3
+Kayıp Yıldız,Kenan Yılmaz,Science Fiction,Mystery,4.7,3
+Sonraki Dünya,Burak Çelik,Science Fiction,Apocalyptic,4.4,1
+Yıldızlar Arasında,Mehmet B. Küçük,Science Fiction,Space Opera,4.6,3
+Gezegenler Arası Savaş,İsmail Hakkı,Science Fiction,Space Combat,4.5,3
+Zaman Yolcusunun Günlüğü,Gizem Aydın,Science Fiction,Time Travel,4.8,3
+Karanlık Evren,Ahmet B. Yıldırım,Science Fiction,Horror,4.7,0
+Karanlık Zihin,Fatma Demir,Science Fiction,Psychological Thriller,4.6,3
+Uzun Yolculuk,Selim Ayhan,Science Fiction,Space Exploration,4.7,3
+Metinlerin Ardında,Elif Hakkı,Science Fiction,Mystery,4.5,3
+Dijital Hüzün,Barış Dönmez,Science Fiction,Cyberpunk,4.4,1
+Yeni Dünya,Gülseren Ayhan,Science Fiction,Post-Apocalyptic,4.7,3
+Işıklar Arasında,Yusuf Can,Science Fiction,Space Opera,4.8,3
+Beyaz Gece,Ömer Yıldırım,Science Fiction,Time Travel,4.6,3
+Simülasyon,Cengiz Yılmaz,Science Fiction,Virtual Reality,4.5,3
+Yüzyılın Sonu,Mustafa Aksoy,Science Fiction,Dystopian,4.7,0
+Kara Kule,Ali Kemal Yıldız,Science Fiction,Fantasy,4.8,0
+The Three-Body Problem,Liu Cixin,Science Fiction,Hard Science Fiction,4.5,0
+The Windup Girl,Paolo Bacigalupi,Science Fiction,Biopunk,4.2,1
+The Paper Menagerie and Other Stories,Ken Liu,Science Fiction,Short Stories,4.6,3
+The Quantum Thief,Hannu Rajaniemi,Science Fiction,Space Opera,4.3,1
+The Poppy War,R.F. Kuang,Science Fiction,Military Science Fiction,4.4,1
+The Wind-Up Girl,Paolo Bacigalupi,Science Fiction,Biopunk,4.2,1
+The Memory Police,Yoko Ogawa,Science Fiction,Dystopian,4.1,1
+The Calcutta Chromosome,Amitav Ghosh,Science Fiction,Medical Thriller,4.0,1
+Sinopticon: A Celebration of Chinese Science Fiction,Various Authors,Science Fiction,Anthology,4.5,0
+AI 2041: Ten Visions for Our Future,Kai-Fu Lee and Chen Qiufan,Science Fiction,Speculative Fiction,4.3,1
+"The Long Way to a Small, Angry Planet",Becky Chambers,Science Fiction,Space Opera,4.4,3
+The City & The City,China Miéville,Science Fiction,Urban Fantasy,4.5,3
+The Space Between Worlds,Micaiah Johnson,Science Fiction,Multiverse,4.3,1
+The Broken Earth Trilogy,N.K. Jemisin,Science Fiction,Speculative Fiction,4.8,3
+Luna: New Moon,Ian McDonald,Science Fiction,Space Opera,4.2,1
+An Absolutely Remarkable Thing,Hank Green,Science Fiction,Dystopian,4.1,1
+Borne,Jeff VanderMeer,Science Fiction,Dystopian,4.4,1
+Shikasta,Doris Lessing,Science Fiction,Philosophical,4.2,1
+The Moon and the Other,John Kessel,Science Fiction,Political,4.0,1
+The Man Who Fell to Earth,Walter Tevis,Science Fiction,Alien Invasion,4.1,1
+The Three-Body Problem,Liu Cixin,Science Fiction,Hard Science Fiction,4.7,0
+The Paper Palace,Miranda Cowley Heller,Science Fiction,Speculative Fiction,4.3,1
+The Quantum Thief,Hannu Rajaniemi,Science Fiction,Space Opera,4.5,3
+The Windup Girl,Paolo Bacigalupi,Science Fiction,Biopunk,4.1,1
+The Stars Are Ours!,Andre Norton,Science Fiction,Space Exploration,3.9,1
+The Forever War,Joe Haldeman,Science Fiction,Military Science Fiction,4.3,1
+Hyperion,Dan Simmons,Science Fiction,Space Opera,4.5,3
+The Dispossessed,Ursula K. Le Guin,Science Fiction,Political Science Fiction,4.4,1
+All Systems Red,Martha Wells,Science Fiction,AI,4.2,1
+A Psalm for the Wild-Built,Becky Chambers,Science Fiction,Dystopian,4.3,1
+Red Mars,Kim Stanley Robinson,Science Fiction,Hard Science Fiction,4.3,1
+The Windup Girl,Paolo Bacigalupi,Science Fiction,Biopunk,4.1,1
+The City & The City,China Miéville,Science Fiction,Speculative Fiction,4.2,1
+The Left Hand of Darkness,Ursula K. Le Guin,Science Fiction,Political Science Fiction,4.5,3
+The Invisible Man,H.G. Wells,Science Fiction,Classics,4.1,1
+Neuromancer,William Gibson,Science Fiction,Cyberpunk,4.4,1
+The Man in the High Castle,Philip K. Dick,Science Fiction,Alternate History,4.3,1
+The Wind-Up Girl,Paolo Bacigalupi,Science Fiction,Biopunk,4.1,1
+The Book of M,Peng Shepherd,Science Fiction,Post-Apocalyptic,4.2,1
+"The Long Way to a Small, Angry Planet",Becky Chambers,Science Fiction,Space Opera,4.3,1
+Moribito: Guardian of the Spirit,Nahoko Uehashi,Fantasy,Adventure,4.5,5
+The Poppy War,R.F. Kuang,Fantasy,Adventure,4.3,5
+The Girl Who Fell Beneath the Sea,Axie Oh,Fantasy,Adventure,4.2,1
+A Magic Steeped in Poison,Judy I. Lin,Fantasy,Adventure,4.1,1
+The Apothecary Diaries,Natsu Hyuuga,Historical Fiction,Adventure,4.4,5
+Catfish and Mandala: A Two-Wheeled Voyage Through the Landscape and Memory of Vietnam,Andrew X. Pham,Memoir,Adventure,4.3,1
+Sherpa: The Memoir of Ang Tharkay,Ang Tharkay,Memoir,Adventure,4.5,5
+The Wind-Up Bird Chronicle,Haruki Murakami,Magical Realism,Adventure,4.2,1
+The White Tiger,Aravind Adiga,Thriller,Adventure,4.1,1
+The Tea Girl of Hummingbird Lane,Lisa See,Historical Fiction,Adventure,4.3,5
+The Night Tiger,Yangsze Choo,Historical Fiction,Adventure,4.4,5
+The Ghost Bride,Yangsze Choo,Historical Fiction,Adventure,4.2,1
+Kite Runner,Khaled Hosseini,Historical Fiction,Adventure,4.5,5
+The Alchemist,Paulo Coelho,Philosophical Fiction,Adventure,4.7,0
+The Thousand Autumns of Jacob de Zoet,David Mitchell,Historical Fiction,Adventure,4.1,1
+The Burning Chambers,Kate Mosse,Historical Fiction,Adventure,4.3,5
+The Shadow of the Wind,Carlos Ruiz Zafón,Historical Fiction,Adventure,4.5,5
+The Sea of Monsters,Rick Riordan,Fantasy,Adventure,4.3,5
+The Lost City of Z,David Grann,Non-fiction,Adventure,4.4,1
+The Orphan's Tale,Pam Jenoff,Historical Fiction,Adventure,4.2,1
+Shantaram,Gregory David Roberts,Adventure,Crime,4.6,5
+Into the Wild,Jon Krakauer,Adventure,Biography,4.5,5
+Life of Pi,Yann Martel,Adventure,Fantasy,4.7,4
+The Call of the Wild,Jack London,Adventure,Classic,4.3,5
+The Road,Cormac McCarthy,Adventure,Dystopian,4.4,5
+The Adventures of Huckleberry Finn,Mark Twain,Adventure,Classic,4.6,5
+The Lost World,Sir Arthur Conan Doyle,Adventure,Science Fiction,4.1,1
+The Three Musketeers,Alexandre Dumas,Adventure,Historical Fiction,4.5,5
+The Secret Garden,Frances Hodgson Burnett,Adventure,Children's Literature,4.4,5
+The Mysterious Island,Jules Verne,Adventure,Science Fiction,4.3,2
+The Poppy War,R.F. Kuang,Fantasy,Historical Fiction,4.3,5
+The Grace of Kings,Ken Liu,Fantasy,Adventure,4.2,1
+Spin the Dawn,Elizabeth Lim,Fantasy,Romance,4.1,1
+The Sword of Kaigen,M.L. Wang,Fantasy,Adventure,4.5,5
+The Dragon Republic,R.F. Kuang,Fantasy,Historical Fiction,4.4,5
+The Dragon's Promise,Elizabeth Lim,Fantasy,Adventure,3.8,1
+Shadow of the Fox,Julie Kagawa,Fantasy,Adventure,4.2,1
+Under Heaven,Guy Gavriel Kay,Fantasy,Historical Fiction,4.3,5
+In the Vanisher's Palace,Aliette de Bodard,Fantasy,Romance,4.1,1
+The Dandelion Dynasty,Ken Liu,Fantasy,Adventure,4.4,5
+The Tiger's Daughter,K. Arsenault Rivera,Fantasy,Adventure,4.1,1
+Gilded Wolves,Roshani Chokshi,Fantasy,Heist,4.2,1
+The Empress of Salt and Fortune,Nghi Vo,Fantasy,Historical Fiction,4.3,5
+Wicked As You Wish,Renee Ahdieh,Fantasy,Adventure,4.1,1
+The Night Tiger,Yangsze Choo,Fantasy,Historical Fiction,4.4,5
+The House of Shattered Wings,Aliette de Bodard,Fantasy,Urban Fantasy,4.0,1
+The Cloud Atlas,David Mitchell,Fantasy,Science Fiction,4.3,2
+City of Stairs,Robert Jackson Bennett,Fantasy,Mystery,4.1,1
+The Girl of Fire and Thorns,Rae Carson,Fantasy,Adventure,4.2,1
+The Broken Earth Trilogy,N.K. Jemisin,Fantasy,Dystopian,4.5,5
+The Poppy War,R.F. Kuang,Fantasy,Military Fantasy,4.5,5
+The Bone Shard Daughter,Andrea Stewart,Fantasy,Adventure,4.2,1
+The Inheritance of Orquídea Divina,Zoraida Córdova,Fantasy,Magical Realism,4.3,5
+The Tiger's Wife,Tea Obreht,Fantasy,Magical Realism,4.4,5
+The Court of Broken Knives,Anna Smith Spark,Fantasy,Dark Fantasy,4.0,1
+The Water Knife,Paolo Bacigalupi,Science Fiction,Dystopian,4.1,1
+The Grace of Kings,Ken Liu,Fantasy,Epic Fantasy,4.0,1
+The Atlas Six,Olivia Blake,Fantasy,Urban Fantasy,4.3,2
+Circe,Madeline Miller,Fantasy,Mythology,4.6,2
+A Psalm for the Wild-Built,Becky Chambers,Fantasy,Science Fiction,4.3,2
+The Night Tiger,Yangsze Choo,Romance,Historical Fiction,4.3,1
+Crazy Rich Asians,Kevin Kwan,Romance,Comedy,4.5,0
+A Court of Thorns and Roses,Sarah J. Maas,Romance,Fantasy,4.4,1
+The Kiss of the Concubine,Marie Laval,Romance,Historical Fiction,4.0,1
+The Tea Girl of Hummingbird Lane,Lisa See,Romance,Family Saga,4.2,1
+"Pride, Prejudice, and Other Flavors",Sonali Dev,Romance,Contemporary,4.3,1
+A Thousand Splendid Suns,Khaled Hosseini,Romance,Historical Fiction,4.6,0
+The Rosie Project,Graeme Simsion,Romance,Contemporary,4.2,1
+The Moon in the Palace,Weina Dai Randel,Romance,Historical Fiction,4.0,1
+The Princess and the Fangirl,Ashley Poston,Romance,Young Adult,4.1,1
+The Girl from the Other Side,Nagabe,Romance,Fantasy,4.4,1
+The Remains of the Day,Kazuo Ishiguro,Romance,Historical Fiction,4.6,0
+The Wind-Up Bird Chronicle,Haruki Murakami,Romance,Magical Realism,4.5,0
+Norwegian Wood,Haruki Murakami,Romance,Literary Fiction,4.2,1
+The Palace of Illusions,Chitra Banerjee Divakaruni,Romance,Historical Fiction,4.3,1
+Love in the Time of Cholera,Gabriel García Márquez,Romance,Literary Fiction,4.6,0
+The Tea Girl of Hummingbird Lane,Lisa See,Romance,Historical Fiction,4.2,1
+The Night Circus,Erin Morgenstern,Romance,Fantasy,4.7,0
+Memoirs of a Geisha,Arthur Golden,Romance,Historical Fiction,4.5,0
+The Wedding,Nicholas Sparks,Romance,Contemporary,4.0,1
+The Book Thief,Markus Zusak,Romance,Historical Fiction,4.7,0
+Atonement,Ian McEwan,Romance,Historical Fiction,4.4,1
+The Nightingale,Kristin Hannah,Romance,Historical Fiction,4.6,0
+Call Me by Your Name,André Aciman,Romance,Literary Fiction,4.5,0
+The Fault in Our Stars,John Green,Romance,Young Adult,4.5,3
+The Rosie Project,Graeme Simsion,Romance,Contemporary,4.3,1
+The Sun Is Also a Star,Nicola Yoon,Romance,Young Adult,4.2,1
+Pride and Prejudice,Jane Austen,Romance,Classic,4.8,0
+The Alchemist,Paulo Coelho,Romance,Adventure,4.6,0
+Me Before You,Jojo Moyes,Romance,Contemporary,4.3,1
+The Gene: An Intimate History,Siddhartha Mukherjee,Science,Genetics,4.8,0
+The Great Indian Novel,Shashi Tharoor,Science,Historical,4.5,0
+The Physics of Life,Adrian Bejan,Science,Physics,4.7,3
+The Selfish Gene,Richard Dawkins,Science,Evolutionary Biology,4.9,0
+Cosmos,Carl Sagan,Science,Astronomy,4.8,0
+The Man Who Knew Infinity,Robert Kanigel,Science,Mathematics,4.6,0
+Sapiens: A Brief History of Humankind,Yuval Noah Harari,Science,Anthropology,4.7,0
+The Universe in a Nutshell,Stephen Hawking,Science,Cosmology,4.5,0
+The Emperor of All Maladies,Siddhartha Mukherjee,Science,Medicine,4.9,0
+The Innovators,Walter Isaacson,Science,Technology,4.6,3
+Sapiens: A Brief History of Humankind,Yuval Noah Harari,Science,Anthropology,4.7,0
+The Selfish Gene,Richard Dawkins,Science,Evolution,4.6,0
+A Brief History of Time,Stephen Hawking,Science,Physics,4.9,3
+The Immortal Life of Henrietta Lacks,Rebecca Skloot,Science,Biology,4.8,0
+The Emperor of All Maladies,Siddhartha Mukherjee,Science,Medical History,4.7,0
+The Origin of Species,Charles Darwin,Science,Evolution,5.0,0
+The Mismeasure of Man,Stephen Jay Gould,Science,Psychology,4.7,3
+The Structure of Scientific Revolutions,Thomas S. Kuhn,Science,Philosophy,4.8,3
+The Blind Watchmaker,Richard Dawkins,Science,Evolution,4.6,0
+The Double Helix,James D. Watson,Science,Genetics,4.6,0
+The Universe and the Teacup,K.C. Cole,Science,Physics,4.5,3
+The Gene Machine,Bonnie Rochman,Science,Genetics,4.6,0
+"Thinking, Fast and Slow",Daniel Kahneman,Science,Psychology,4.8,3
+The Man Who Mistook His Wife for a Hat,Oliver Sacks,Science,Neurology,4.7,3
+The Big Bang Theory: The Origin of the Universe,Karen C. Fox,Science,Cosmology,4.6,0
+The Code Book,Simon Singh,Science,Cryptography,4.7,0
+The Invention of Nature,Andrea Wulf,Science,Biology,4.9,0
+Astrophysics for People in a Hurry,Neil deGrasse Tyson,Science,Astrophysics,4.8,0
+The Science of Interstellar,Kip Thorne,Science,Physics,4.5,3
+The Hidden Life of Trees,Peter Wohlleben,Science,Botany,4.7,0
